@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakMax</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <header class="fixed-nav">
+        <div class="container">
+            <div class="navbar">
+                <span class="logo-text">SneakMax</span>
+                <nav class="nav">
+                    <ul class="navnav">
+                        <li><a class="header-link" href="#catalog">Каталог</a></li>
+                        <li><a class="header-link" href="#about">О нас</a></li>
+                        <li><a class="header-link" href="#survey">Подбор товара</a></li>
+                        <li><a class="header-link" href="#team">Наша команда</a></li>
+                        <li><a class="header-link" href="#">Доставка и оплата</a></li>
+                        <li><a class="header-link" href="#contacts">Контакты</a></li>
+                        <li class="basket-space">
+                            <a class="header-link" href="#">Корзина</a>
+                            <!-- <div class="basket"></div> -->
+                            <img id="basket" class="basket" src="img/basket/basket.svg" alt="basket">
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <hr class="header-hr">
+        </div>
+        <div id="order-modal" class="modal-order-body hide">
+            <div class="modal-order">
+                <div class="close-order-modal-d">
+                    <img id="close-order-modal" class="close-modal" src="img/close.svg" alt="close">
+                </div>
+                <div class="modal-basket">
+                    <div class="modal-basket-sneakers-order">
+                        <div class="modal-sneakers">
+                            <div class="modal-order-img-price">
+                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <div class="modal-basket-name-price">
+                                    <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
+                                    <span class="modal-order-s">8 678 ₽</span>
+                                </div>
+                            </div>
+                            <img class="trash" src="img/trash.svg" alt="trash">
+                        </div>
+                        <div class="modal-sneakers">
+                            <div class="modal-order-img-price">
+                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <div class="modal-basket-name-price">
+                                    <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
+                                    <span class="modal-order-s">8 678 ₽</span>
+                                </div>
+                            </div>
+                            <img class="trash" src="img/trash.svg" alt="trash">
+                        </div>
+                        <div class="modal-sneakers">
+                            <div class="modal-order-img-price">
+                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <div class="modal-basket-name-price">
+                                    <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
+                                    <span class="modal-order-s">8 678 ₽</span>
+                                </div>
+                            </div>
+                            <img class="trash" src="img/trash.svg" alt="trash">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-price-order">
+                    <div>
+                        <h4 class="modal-order-buy-h">Итого:</h4>
+                        <span class="modal-price-order-s">25 789 ₽</span>
+                    </div>
+                    <button id="make-order" class="modal-price-order-b">Перейти в корзину</button>
+                </div>
+            </div>
+        </div>
+        <div id="make-order-modal" class="modal-order-body hide">
+            <div class="modal-make-order">
+                <div class="make-order-header">
+                    <h2>Оформление заказа</h2>
+                    <span>Заказ 3456 67</span>
+                </div>
+                <div class="order-list">
+                    <div>
+                        <span>Товаров в заказе:</span>
+                        <span>3 шт</span>
+                    </div>
+                    <div>
+                        <span>Общая сумма заказа:</span>
+                        25 789 ₽
+                    </div>
+                    <div class="make-order-sneakers-list">
+                        <div class="make-order-sneakers-item">
+                            <img src="img/card-1.png" alt="sneakers">
+                            <div>
+                                <h4>Женские кроссовки Puma Force 1 Shadow</h4>
+                                <span>190 789 ₽</span>
+                            </div>
+                            <span>Удалить</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="main-info">
+            <div class="container">
+                <div class="main-info">
+                    <h1 class="main-h">Кроссовки известных брендов с доставкой по России и СНГ</h1>
+                    <p class="main-p">Мы продаем кроссовки брендов Nike, Adidas, Puma, Reebok, Converse и многие другие
+                        по низким ценам</p>
+                    <button class="buy-button">Перейти к покупкам</button>
+                </div>
+                <div class="background-sneakmax">
+                    <span>SneakMax</span>
+                </div>
+            </div>
+        </section>
+        <section id="catalog">
+            <div class="container">
+                <div class="catalog-text2">
+                    <span class="catalog-text">Каталог</span>
+                </div>
+            </div>
+            <div class="container">
+                <div class="catalog">
+                    <div class="matching">
+                        <h3 class="match-h">Подбор по параметрам</h3>
+                        <form action="">
+                            <div class="price">
+                                <span>Цена, руб</span>
+                                <div class="price-scroll">
+                                    <input class="price-box" type="number" value="0">
+                                    <input class="price-box" type="number" value="100000">
+                                </div>
+                                <div class="m-f">
+                                    <span>Пол</span>
+                                    <div class="gender-place">
+                                        <div>
+                                            <input id="male" class="checkbox" type="checkbox" name="gender" value="male">
+                                            <label for="male">Мужской</label>
+                                        </div>
+                                        <div>
+                                            <input class="checkbox" type="checkbox" name="gender" value="women" id="female">
+                                            <label for="female">Женский</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="size-table">
+                                    <span>Размер</span>
+                                    <div class="size-place">
+                                        <div class="size-place-box"><span>35</span></div>
+                                        <div class="size-place-box"><span>36</span></div>
+                                        <div class="size-place-box"><span>37</span></div>
+                                        <div class="size-place-box"><span>38</span></div>
+                                        <div class="size-place-box"><span>39</span></div>
+                                        <div class="size-place-box"><span>40</span></div>
+                                        <div class="size-place-box"><span>41</span></div>
+                                        <div class="size-place-box"><span>42</span></div>
+                                        <div class="size-place-box"><span>43</span></div>
+                                    </div>
+                                </div>
+                                <button class="use-button">Применить</button>
+                                <button class="reset-button" type="reset">Сбросить</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button id="open-modal1" class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="card">
+                            <div class="card-image">                        
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="img/card-1.png" alt="">
+                                <div class="card-buttons">
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
+                            <span>11 000 р</span>
+                        </div>
+                        <div class="show-more">
+                            <button class="show-button">Показать еще</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="modal" class="buy-modal-bg hide">
+
+                    <div  class="buy-modal">
+                        <!-- <div id="close-modal" class="close-modal">
+                            <img src="img/close.svg" alt="close">
+                        </div> -->
+                        <div class="img-order">
+                            <img class="modal-main-img" src="img/card-1.png" alt="">
+                            <div class="modal-order-space">
+                                <div class="art-close">
+                                    <span class="art-s">Артикул: 879876</span>
+                                    <span class="art-s">В наличии: 13 шт</span>
+                                    <img id="close-modal" class="close-modal" src="img/close.svg" alt="close">
+                                </div>
+                                <h2 class="modal-order-sneakers-h">Женские кроссовки Puma Force 1 Shadow</h2>
+                                <div class="stars">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">                           
+                                </div>
+                                <span class="modal-s">Выберите размер</span>
+                                <div class="modal-ul-d">
+                                    <ul class="modal-ul">
+                                        <li>36</li>
+                                        <li>37</li>
+                                        <li>38</li>
+                                        <li>39</li>
+                                        <li>40</li>
+                                    </ul>
+                                </div>
+                                <div class="modal-prices">
+                                    <span class="curr-price">19 789 ₽</span>
+                                    <span class="wo-sale-price">20 578 ₽</span>
+                                </div>
+                                <button class="modal-order-b">Заказать</button>
+                            </div>
+                        </div>
+                        <div class="img-advs">
+                            <div class="modal-imgs">
+                                <img src="img/card-1.png" alt="sneakers">
+                                <img src="img/card-1.png" alt="sneakers">
+                                <img src="img/card-1.png" alt="sneakers">
+                                <img src="img/card-1.png" alt="sneakers">
+                                <img src="img/card-1.png" alt="sneakers">
+                                <img src="img/card-1.png" alt="sneakers">
+                            </div>
+                            <div class="modal-advs">
+                                <span class="modal-adv">Бесплатная доставка до двери</span>
+                                <span class="modal-adv">Оплата заказа при получении</span>
+                                <span class="modal-adv">Обмен в течении двух недель</span>
+                            </div>
+                        </div>
+                        <div class="modal-discription">
+                            <div class="discr">
+                                <h3 class="modal-discr-h">Описание</h3>
+                                <p class="discr-p">Кроссовки Nike Blazer Mid '77 Vintage Suede с винтажной подошвой возрождают стиль баскетбольных моделей Nike прошлого,
+                                создавая впечатление, что они хранились в шкафу долгие годы.</p>
+                            </div>
+                            <div class="charact">
+                                <h3 class="modal-charact-h">Характеристики</h3>
+                                <span class="charact-s">Пол: Мужской</span>
+                                <span class="charact-s">Цвета: Разноцветный</span>
+                                <span class="charact-s">Состав: Кожа, текстиль, резина</span>
+                                <span class="charact-s">Страна: Вьетнам</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+                </div>
+        </section>
+        <section id="about">
+            <div class="container">
+                <div class="about">
+                    <div class="about-section">
+                        <h2 class="about-h">Пара слов о нас</h2>
+                        <p class="about-p">Спорт держит нас в форме. Учит дисциплине. Объединяет нас. Через спорт мы
+                            можем менять жизни. В том числе с помощью
+                            воодушевляющих историй спортсменов. Чтобы помочь тебе подняться и двигаться вперед.</p>
+                        <div class="about-logo-space">
+                            <span class="about-logo">SneakMax</span>
+                        </div>
+                    </div>
+                    <img class="about-img" src="img/about.jpg" alt="man">
+                </div>
+            </div>
+            <img class="figure1" src="img/figures/figure1.svg" alt="">
+        </section>
+        <section id="survey">
+            <form id="activeForm" class="form" action="script/form.php" method="POST">
+                <div class="container survey-section">
+                    <div id="s1">
+                        <h2 class="survey-h">Мы подберем идеальную пару для вас</h2>
+                        <span class="survey-s1">Ответьте на три вопроса и мы вышлем каталог с самыми подходящими для вас
+                            моделями</span>
+                        <hr class="survey-hr">
+                        <div class="survey-s2-m">
+                            <span class="survey-s2">Какой тип кроссовок рассматриваете?</span>
+                        </div>
+                        <div id="s3" class="survey">
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice1" type="checkbox" name="choice1">
+                                <label class="label1" for="choice1">Кеды</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice2" type="checkbox" name="choice2">
+                                <label class="label1" for="choice2">Кеды</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice3" type="checkbox" name="choice3">
+                                <label class="label1" for="choice3">Кеды</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice4" type="checkbox" name="choice4">
+                                <label class="label1" for="choice4">Кеды</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice5" type="checkbox"  name="choice5">
+                                <label class="label1" for="choice5">Кеды</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="choice6" type="checkbox" name="choice6">
+                                <label class="label1" for="choice6">Кеды</label>
+                            </div>
+                        </div>
+                        
+                        <div id="s4" class="survey hide">
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <inpu id="schoice1" type="checkbox" name="schoice1">
+                                <label for="schoice1" class="label2">Менее 36</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="schoice2" type="checkbox" name="schoice2">
+                                <label for="schoice2" class="label2">36-38</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="schoice3" type="checkbox" name="schoice3">
+                                <label for="schoice3" class="label2">39-41</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="schoice4" type="checkbox" name="schoice4">
+                                <label for="choice4" class="label2">39-41</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="schoice5" type="checkbox" name="schoice5">
+                                <label for="schoice5" class="label2">45-47</label>
+                            </div>
+                            <div class="survey-el">
+                                <img src="img/survey.jpg" alt="">
+                                <input id="schoice6" type="checkbox" name="schoice6">
+                                <label for="schoice6" class="label2">48 и больше</label>
+                            </div>
+                        </div>
+                        
+                        <div id="s5" class="survey-text hide">
+                            <h4 class="moments">Уточните какие-либо моменты</h4>
+                            <input class="survey-input" id="survey-input" type="textarea" placeholder="Введите сообщение" name="message">
+                            <div id="error5" class="error hide">Введите сообщение</div>
+                        </div>
+                        
+                        <hr class="survey-hr">
+                        <div class="survey-footer">
+                            <div class="page-space">
+                                <button id="previous-button" class="previous hide">
+                                    <img class="previous-img" src="img/back.png" alt="back">
+                                </button>
+                                <div>
+                                    <span id="step">1</span>
+                                    <span>из 3</span>
+                                </div>
+                            </div>
+                            <button type="button" class="survey-button" id="next-step">Следующий шаг</button>
+                        </div>
+                    </div>
+                    <div id="s2" class="survey-ready hide">
+                        <h2 class="survey-ready-h">Ваша подборка готова!</h2>
+                        <span class="survey-ready-s">Оставьте свои контактные данные, чтобы бы мы могли отправить
+                            подготовленный для вас каталог</span>
+                        <hr class="survey-ready-hr">
+                        <div class="survey-ready-form">
+                            <div class="final">
+                                <h2 class="final-h">Получить предложение</h2>
+                                <span class="final-s">Получите подборку подходящих для вас моделей на почту</span>
+                            </div>
+                                <input class="survey-ready-input" type="text" id="username1" name="username"
+                                    placeholder="Ваше имя">
+                                <div id="error1" class="error"></div>
+                                <input class="survey-ready-input" type="email" id="email" name="email" placeholder="E-mail">
+                                <div id="error2" class="error"></div>
+                                <input class="survey-ready-submit" id="form-submit1" type="submit" value="Отправить">
+                                <img class="form-phone" src="img/phone.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+        <section id="team">
+            <div class="container">
+                <h2 class="team-h">Наша команда</h2>
+                <div class="team">
+                    <div>
+                        <img src="img/team/member-1.jpg" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                    <div>
+                        <img src="img/team/member-2.png" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                    <div>
+                        <img src="img/team/member-3.jpg" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                    <div>
+                        <img src="img/team/member-4.png" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                    <div>
+                        <img src="img/team/member-5.png" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                    <div>
+                        <img src="img/team/member-6.png" alt="">
+                        <h4 class="team-s1">Максим Золотарев</h4>
+                        <span class="team-s2">Администратор</span>
+                    </div>
+                </div>
+            </div>
+            <img class="figure2" src="img/figures/figure2.svg" alt="">
+        </section>
+        <section id="questions">
+            <div class="container">
+                <h2>Часто задаваемые вопросы</h2>
+                <div class="questions">
+                    <hr>
+                    <button id="open" class="q-closed">
+                        <h4 class="question-h4">Вопрос 1</h4>
+                        <div id="open-close" class="open-img"></div>
+                    </button>
+                    <span id="answer1" class="hide">А это ответ 1: в комплексе функционируют 6 детских садов с
+                        площадками, воспитателями и всякими другими людьми</span>
+                    <hr class="question-hr">
+                    <button id="open2" class="q-closed">
+                        <h4 class="question-h4">Вопрос 1</h4>
+                        <div id="open-close2" class="open-img"></div>
+                    </button>
+                    <span id="answer2" class="hide">А это ответ 2: в комплексе функционируют 6 детских садов с
+                        площадками, воспитателями и
+                        всякими другими людьми</span>
+                    <hr class="question-hr">
+                </div>
+            </div>
+        </section>
+        <section id="contacts">
+            <div class="container">
+                <div class="contactsmap">
+                    <div>
+                        <h2 class="contacts-h">Контакты</h2>
+                        <div class="contacts">
+                            <div class="office">
+                                <h4 class="contact-type">ГЛАВНЫЙ ОФИС</h4>
+                                <button class="office-button">?</button>
+                                <div class="tooltip">
+                                    <span>Адрес и телефон для корреспонденции, инвесторов. Вопросы о доставке, качестве обслуживания и товара просьба задавать в
+                                    отдел продаж</span>
+                                </div>
+                            </div>
+                            <a class="phonenumber" href="tel:78007898989">+7 800 789 89 89</a>
+                            <span>г. Санкт-Петербург, Комсомольская, 43 к1</span>
+                            <div>
+                            </div>
+                            <div class="contacts">
+                                <h4 class="contact-type">ОТДЕЛ ПРОДАЖ</h4>
+                                <a class="phonenumber" href="tel:78007898989">+7 800 789 89 89</a>
+                                <span>г. Санкт-Петербург, Комсомольская, 43 к1</span>
+                            </div>
+                            <div class="socialmedia">
+                                <a href="vk.com" target="_blank">
+                                    <img src="img/vk.svg" alt="VKontakte">
+                                </a>
+                                <a href="instagram.com" target="_blank">
+                                    <img src="img/inst.svg" alt="instagram">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3085.325776410771!2d27.556944625233477!3d53.89156109659352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1z0LHQs9GC0YM!5e0!3m2!1sru!2sus!4v1759701467743!5m2!1sru!2sus"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="feedback">
+            <div class="container">
+                <div class="feedback">
+                    <div class="feedback-questions">
+                        <div class="question-space">
+                            <h2 class="feedback-h">Есть вопросы?</h2>
+                            <span class="feedback-s">Заполните форму и наш менеджер свяжется с вами</span>
+                        </div>
+                        <form class="form" id="activeForm2" action="script/form2.php" method="POST">
+                            <input class="form-label" type="text" name="username" id="username2" placeholder="Ваше имя">
+                            <div id="error3" class="error"></div>
+                            <input class="form-label" type="tel" name="tel" id="tel" placeholder="Номер телефона">
+                            <div id="error4" class="error"></div>
+                            <input class="form-label-submit" type="submit" id="form-submit2" value="Отправить">
+                        </form>
+                    </div>
+                    <div class="inst-place">
+                        <div class="inst-text">
+                            <img src="img/sm/inst-text.svg" alt="inst">
+                        </div>
+                        <div class="socialmedia-place">
+                            <img class="grid-img" src="img/sm/img1.jpg" alt="">
+                            <img class="third" src="img/sm/img3.jpg" alt="">
+                            <img class="grid-img" src="img/sm/img2.jpg" alt="">
+                            <img class="grid-img" src="img/sm/img4.jpg" alt="">
+                            <img class="grid-img" src="img/sm/img5.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="navbar">
+                <span class="logo-text">SneakMax</span>
+                <nav class="nav">
+                    <ul class="navnav">
+                        <li><a class="footer-a" href="#catalog">Каталог</a></li>
+                        <li><a class="footer-a" href="#about">О нас</a></li>
+                        <li><a class="footer-a" href="#survey">Подбор товара</a></li>
+                        <li><a class="footer-a" href="#team">Наша команда</a></li>
+                        <li><a class="footer-a" href="#">Доставка и оплата</a></li>
+                        <li><a class="footer-a" href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </footer>
+    <script src="script/script.js"></script>
+</body>
+
+</html>
