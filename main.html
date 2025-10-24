@@ -88,14 +88,17 @@
             <div class="modal-make-order">
                 <div class="make-order-header">
                     <h2 class="make-order-h2">Оформление заказа</h2>
-                    <span class="make-order-h2-s">Заказ 3456 67</span>
+                    <div class="make-order-s-i">
+                        <span class="make-order-h2-s">Заказ 3456 67</span>
+                        <img class="close-make-order-button" id="close-make-order" src="img/close.svg" alt="close">
+                    </div>
                 </div>
                 <div class="order-list">
-                    <div>
+                    <div class="make-order-info-item">
                         <span class="make-order-info">Товаров в заказе:</span>
                         <span class="make-order-info-main">3 шт</span>
                     </div>
-                    <div>
+                    <div class="make-order-info-item">
                         <span class="make-order-info">Общая сумма заказа:</span>
                         <span class="make-order-info-main">25 789 ₽</span>
                     </div>
@@ -109,7 +112,7 @@
                                     <span>190 789 ₽</span>
                                 </div>
                             </div>
-                            <span>Удалить</span>
+                            <span class="make-order-del">Удалить</span>
                         </div>
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
@@ -119,7 +122,7 @@
                                     <span>190 789 ₽</span>
                                 </div>
                             </div>
-                            <span>Удалить</span>
+                            <span class="make-order-del">Удалить</span>
                         </div>
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
@@ -129,14 +132,27 @@
                                     <span>190 789 ₽</span>
                                 </div>
                             </div>
-                            <span>Удалить</span>
+                            <span class="make-order-del">Удалить</span>
+                        </div>
+                        <div class="make-order-sneakers-item">
+                            <div class="make-order-m-d">
+                                <img class="make-order-sneakers-item-img" src="img/card-1.png" alt="sneakers">
+                                <div>
+                                    <h4 class="make-order-h4">Женские кроссовки Puma Force 1 Shadow</h4>
+                                    <span>190 789 ₽</span>
+                                </div>
+                            </div>
+                            <span class="make-order-del">Удалить</span>
                         </div>
                     </div>
                 </div>
-                <form class="make-order-form" action="">
-                    <input type="text" placeholder="Ваше имя">
-                    <input type="tel" placeholder="Номер телефона">
-                    <input type="email" placeholder="E-mail">
+                <form id="make-order-send" class="make-order-form" action="">
+                    <input id="make-order-username" class="make-order-form-input" type="text" placeholder="Ваше имя">
+                    <div id="make-order-error1" class="error"></div>
+                    <input id="make-order-phone" type="tel" class="make-order-form-input" placeholder="Номер телефона">
+                    <div id="make-order-error2" class="error"></div>
+                    <input id="make-order-email" class="make-order-form-input" type="email" placeholder="E-mail">
+                    <div id="make-order-error3" class="error"></div>
                     <button class="make-order-submit" type="submit">Оформить заказ</button>
                 </form>
             </div>

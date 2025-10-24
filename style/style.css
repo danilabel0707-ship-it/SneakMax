@@ -1379,6 +1379,8 @@ footer{
     background: #FFFFFF;
     position: relative;
     padding: 20px;
+    max-height: 700px;
+    overflow: auto;
 }
 
 .make-order-header{
@@ -1397,6 +1399,8 @@ footer{
     display: flex;
     flex-direction: column;
     gap: 10px;
+    max-height: 250px;
+    overflow: auto;
 }
 
 .make-order-sneakers-item{
@@ -1406,8 +1410,8 @@ footer{
 }
 
 .make-order-sneakers-item-img {
-    max-width: 50px;
-    max-height: 46px;
+    max-width: 80px;
+    max-height: 90px;
     object-fit: cover;
     margin-right: 10px;
 }
@@ -1459,7 +1463,7 @@ footer{
     flex-direction: column;
 }
 
-.make-order-form > input {
+.make-order-form-input {
     margin-bottom: 15px;
     padding: 20px;
     background-color: #F6F6F6;
@@ -1484,4 +1488,23 @@ footer{
 .make-order-submit:active {
     background-color: #8C2828;
     transition-duration: 0.4s;
+}
+
+.make-order-s-i {
+    display: flex;
+}
+
+.close-make-order-button {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.make-order-del {
+    font-size: 14px;
+    color: #B2B5BB;
+    cursor: pointer;
+}
+
+.make-order-info-item {
+    margin-bottom: 20px;
 }

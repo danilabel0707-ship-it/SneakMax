@@ -245,8 +245,45 @@ document.getElementById('close-order-modal').addEventListener('click', function(
 const MAKE_MODAL_ORDER = document.getElementById('make-order-modal');
 document.getElementById('make-order').addEventListener('click', function(){
     MAKE_MODAL_ORDER.classList.replace('hide', 'flex');
-    BODY.classList.toggle('overflow');
 })
 
+document.getElementById('close-make-order').addEventListener('click', function(){
+    MAKE_MODAL_ORDER.classList.replace('flex', 'hide');
+    BODY.classList.remove('overflow');
+})
 
+document.getElementById('make-order-send').addEventListener('submit', function(event){
+    const USER_NAME = document.getElementById('make-order-username').value.trim();
+    const EMAIL = document.getElementById('make-order-email').value.trim();
+    const PHONE = document.getElementById('make-order-phone').value.trim();
+    const ERROR_1 = document.getElementById('make-order-error1');
+    const ERROR_2 = document.getElementById('make-order-error2');
+    const ERROR_3 = document.getElementById('make-order-error3');
+    const INPUT = document.querySelectorAll('.make-order-form-input')
+
+    ERROR_1.textContent = '';
+    ERROR_2.textContent = '';
+    ERROR_3.textContent = '';
+    
+    let hasErrors = false;
+    
+    if(USER_NAME === ''){
+        ERROR_1.textContent = 'Введите имя';
+        hasErrors = true;
+    }
+    
+    if (PHONE === ''){
+        ERROR_2.textContent = 'Введите номер телефона';
+        hasErrors = true;
+    }
+    
+    if (EMAIL === '') {
+        ERROR_3.textContent = 'Введите почту';
+        hasErrors = true;
+    }
+    
+    if(hasErrors){
+        event.preventDefault();
+    }
+});
 
