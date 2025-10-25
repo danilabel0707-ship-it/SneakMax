@@ -287,3 +287,7 @@ document.getElementById('make-order-send').addEventListener('submit', function(e
     }
 });
 
+document.getElementById('make-order-down').addEventListener('click', function(){
+    const MAKE_MODAL_ORDER_LIST = document.getElementById('make-order-sneakers-list');
+    MAKE_MODAL_ORDER_LIST.classList.replace('hide', 'flex');
+})

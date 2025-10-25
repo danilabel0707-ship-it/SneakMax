@@ -109,11 +109,17 @@ header {
     z-index: 5;
 }
 
-.navbar {
+.navbar1 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* padding-top: 10px; */
+    padding-top: 10px;
+}
+
+.navbar2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .nav{
@@ -205,6 +211,7 @@ header {
     color: #FFFFFF;
     border: 0px;
     border-radius: 4px;
+    display: inline-block;
 }
 
 .buy-button:hover{
@@ -1396,7 +1403,7 @@ footer{
 }
 
 .make-order-sneakers-list{
-    display: flex;
+    /* display: flex; */
     flex-direction: column;
     gap: 10px;
     max-height: 250px;
@@ -1407,11 +1414,12 @@ footer{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-right: 15px;
 }
 
 .make-order-sneakers-item-img {
     max-width: 80px;
-    max-height: 90px;
+    max-height: 80px;
     object-fit: cover;
     margin-right: 10px;
 }
@@ -1450,7 +1458,6 @@ footer{
 
 .make-order-h3 {
     color: #444B58;
-    margin-bottom: 30px;
 }
 
 .make-order-price {
@@ -1507,4 +1514,15 @@ footer{
 
 .make-order-info-item {
     margin-bottom: 20px;
+}
+
+.make-order-h3-i{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.make-order-h3-i > img{
+    cursor: pointer;
+    margin-left: 5px;
 }
