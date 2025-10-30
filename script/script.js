@@ -104,20 +104,21 @@ document.getElementById('activeForm2').addEventListener('submit', function (even
     ERROR_3.textContent = '';
     ERROR_4.textContent = '';
 
+    let hasErrors = false;
+
     if (USER_NAME === '') {
         ERROR_3.textContent = 'Введите имя';
-        if (TEL === '') {
-            ERROR_4.textContent = 'Введите номер телефона';
-            event.preventDefault();
-            return;
-        }
-        event.preventDefault();
-        return;
+        hasErrors = true;
     }
+
+
     if (TEL === '') {
         ERROR_4.textContent = 'Введите номер телефона';
+        hasErrors = true;
+    }
+
+    if(hasErrors){
         event.preventDefault();
-        return;
     }
 })
 
@@ -289,5 +290,12 @@ document.getElementById('make-order-send').addEventListener('submit', function(e
 
 document.getElementById('make-order-down').addEventListener('click', function(){
     const MAKE_MODAL_ORDER_LIST = document.getElementById('make-order-sneakers-list');
-    MAKE_MODAL_ORDER_LIST.classList.replace('hide', 'flex');
+    if (MAKE_MODAL_ORDER_LIST.classList.contains('flex')){
+        MAKE_MODAL_ORDER_LIST.classList.replace('flex', 'hide');
+        document.getElementById('make-order-down').classList.toggle('transform-img')
+    }
+    else{
+        MAKE_MODAL_ORDER_LIST.classList.replace('hide', 'flex');
+        document.getElementById('make-order-down').classList.remove('transform-img')
+    }
 })
