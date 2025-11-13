@@ -16,6 +16,7 @@
 <body>
     <header class="fixed-nav">
         <div class="container">
+            <div class="logo-text2">SneakMax</div>
             <div class="navbar1">
                 <span class="logo-text">SneakMax</span>
                 <nav class="nav">
@@ -31,8 +32,25 @@
                             <!-- <div class="basket"></div> -->
                             <img id="basket" class="basket" src="img/basket/basket.svg" alt="basket">
                         </li>
-                    </ul>
+                    </ul>                  
                 </nav>
+            </div>
+            <div class="burger-nav">
+                <div class="burger-basket">
+                    <img id="burger" class="burger" src="img/burger.svg" alt="burger-menu">
+                    <div class="basket-space">
+                        <a class="header-link" href="#">Корзина</a>
+                        <img id="basket" class="basket" src="img/basket/basket.svg" alt="basket">
+                    </div>
+                </div>
+                <ul id="burger-list" class="hide">
+                    <li><a class="header-link" href="#catalog">Каталог</a></li>
+                    <li><a class="header-link" href="#about">О нас</a></li>
+                    <li><a class="header-link" href="#survey">Подбор товара</a></li>
+                    <li><a class="header-link" href="#team">Наша команда</a></li>
+                    <li><a class="header-link" href="#">Доставка и оплата</a></li>
+                    <li><a class="header-link" href="#contacts">Контакты</a></li>
+                </ul>            
             </div>
             <hr class="header-hr">
         </div>
@@ -669,7 +687,7 @@
                             </div>
                         </div>
                     </div>
-                    <div>
+                    <div class="map">
                         <iframe
                             src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3085.325776410771!2d27.556944625233477!3d53.89156109659352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1z0LHQs9GC0YM!5e0!3m2!1sru!2sus!4v1759701467743!5m2!1sru!2sus"
                             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
@@ -696,7 +714,9 @@
                     </div>
                     <div class="inst-place">
                         <div class="inst-text">
+                        <a href="https://www.instagram.com/">
                             <img src="img/sm/inst-text.svg" alt="inst">
+                        </a>
                         </div>
                         <div class="socialmedia-place">
                             <img class="grid-img" src="img/sm/img1.jpg" alt="">
@@ -725,6 +745,7 @@
                     </ul>
                 </nav>
             </div>
+        </div>
     </footer>
     <script src="script/script.js"></script>
 </body>

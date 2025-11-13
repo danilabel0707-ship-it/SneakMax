@@ -1,3 +1,4 @@
+
 const OPEN = document.getElementById('open');
 const OPEN_IMG = document.getElementById('open-close');
 const ANS_1 = document.getElementById('answer1');
@@ -291,11 +292,16 @@ document.getElementById('make-order-send').addEventListener('submit', function(e
 document.getElementById('make-order-down').addEventListener('click', function(){
     const MAKE_MODAL_ORDER_LIST = document.getElementById('make-order-sneakers-list');
     if (MAKE_MODAL_ORDER_LIST.classList.contains('flex')){
-        MAKE_MODAL_ORDER_LIST.classList.replace('flex', 'hide');
+        MAKE_MODAL_ORDER_LIST.classList.replace('flex', 'hide');   
         document.getElementById('make-order-down').classList.toggle('transform-img')
     }
     else{
         MAKE_MODAL_ORDER_LIST.classList.replace('hide', 'flex');
         document.getElementById('make-order-down').classList.remove('transform-img')
     }
-})
+});
+
+const BURGER_LIST = document.getElementById('burger-list')
+document.getElementById("burger").addEventListener('click', function(){
+    BURGER_LIST.classList.toggle('burger-list');
+});

@@ -149,6 +149,14 @@ header {
     color: #FFFFFF;
 }
 
+.logo-text2 {
+    display: none;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
 .header-hr{
     color: #FFFFFF;
     opacity: 50%;
@@ -1178,7 +1186,7 @@ footer{
 }
 
 .modal-adv::before{
-    content: url('/Лабы/ЛР\ 2/img/adv.svg');
+    content: url('../img/adv.svg');
     margin-right: 20px;
 }
 
@@ -1548,12 +1556,216 @@ footer{
 }
 
 .checkbox:checked{
-    background-color: #0b4439;
-    background-image: url(../img/square.png);
+    /* background-color: #0b4439; */
+    background-image: url("../img/square.png");
+    background-size: 36%;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .checkbox-label{
     display: flex;
     align-items: center;
     margin: 5px 0;
+}
+
+.burger-nav{
+    display: none;
+}
+
+.burger-basket{
+    display: flex;
+    justify-content: space-between;
+}
+
+.burger{
+    cursor: pointer;
+}
+
+.burger-list {
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (max-width:1200px){
+    .container{
+        max-width: 1000px;
+    }
+    
+    .card{
+        max-width: 33%;
+    }
+
+    .survey-el{
+        max-width: 32%;
+    }
+
+    .team > div {
+        max-width: 30%;
+    }
+
+    .inst-place{
+        max-width: 55%;
+    }
+
+    .socialmedia-place{
+        gap: 5px;
+    }
+
+    .third{
+        height: 100%;
+    }
+
+    .grid-img{
+        height: 159px;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .container{
+        max-width: 700px;
+    }
+
+    .nav{
+        width: 100%;
+    }
+
+    .navbar1{
+        padding: 12px 0px;
+    }
+    
+    .logo-text{
+        display: none;
+    }
+
+    .logo-text2{
+        display: flex;
+    }
+
+    .matching{
+        max-width: 46%;
+    }
+
+    .card{
+        max-width: 46%;
+    }
+
+    .about-img{
+        max-width: 70%;
+    }
+
+    .about-h{
+        font-size: 25px;
+    }
+
+    .about-p{
+        font-size: 13px;
+    }
+
+    .survey-h{
+        font-size: 24px;
+    }
+
+    .survey-s1{
+        font-size: 13px;
+    }
+
+    .checkbox{
+        width: 20px;
+        height: 20px;
+    }
+
+    .map{
+        display: none;
+    }
+
+    .inst-place{
+        display: none;
+    }
+
+    .feedback{
+        justify-content: center;
+    }
+
+    .feedback-questions{
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .container {
+        max-width: 400px;
+    }
+
+    .about-img{
+        display: none;
+    }
+
+    .about-section{
+        width: 58%;
+    }
+    
+    #about{
+        margin: 30px 0px;
+        padding: 30px 0px;
+    }
+
+    .card{
+        max-width: 100%;
+    }
+
+    .matching{
+        max-width: 58%;
+    }
+
+    .survey-el{
+        max-width: 100%;
+    }
+
+    .survey-s2{
+        font-size: 20px;
+    }
+
+    .survey-button{
+        padding: 12px 5px;
+        font-size: 13px;
+    }
+
+    .team{
+        position: relative;
+        z-index: 1;
+    }
+
+    .team-h{
+        position: relative;
+        z-index: 1;
+    }
+
+    .team > div {
+        max-width: 47%;
+    }
+
+    .background-sneakmax span {
+        font-size: 113px;
+    }
+
+    .background-sneakmax{
+        top: -112px;
+    }
+
+    .main-info{
+        width: 100%;
+    }
+
+    .navbar1{
+        display: none;
+    }
+
+    .burger-nav{
+        display: block;
+    }
+
+    .navnav{
+        display: block;
+    }
 }
