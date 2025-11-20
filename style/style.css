@@ -573,7 +573,7 @@ header {
 }
 
 .survey-input{
-    width: 45%;
+    max-width: 45%;
     padding-bottom: 200px;
     border-radius: 4px;
     border: none;
@@ -621,12 +621,12 @@ header {
 .survey-ready-input{
     padding: 15px;
     margin-bottom: 15px;
-    width: 60%;
+    max-width: 60%;
 }
 
 
 .survey-ready-submit{
-    width: 30%;
+    max-width: 30%;
     margin-top: 15px;
     background-color: #F14F4F;
     color: #FFFFFF;
@@ -1111,11 +1111,16 @@ footer{
     justify-content: space-between;
 }
 
-.modal-ul > li {
+.modal-ul-item {
     padding: 5px 25px;
     border-radius: 4px;
     border: 1px solid #B2B5BB;
+    transition-duration: 0.4s;
+    user-select: none;
+}
 
+.modal-ul-item:hover {
+    border: 1px solid #ab2525;
 }
 
 .modal-prices{
@@ -1621,7 +1626,7 @@ footer{
     }
 }
 
-@media screen and (max-width:1000px) {
+@media screen and (max-width:1070px) {
     .container{
         max-width: 700px;
     }
@@ -1692,7 +1697,7 @@ footer{
     }
 }
 
-@media screen and (max-width:700px) {
+@media screen and (max-width:800px) {
     .container {
         max-width: 400px;
     }
@@ -1767,5 +1772,129 @@ footer{
 
     .navnav{
         display: block;
+    }
+
+    .nav{
+        text-align: center;
+    }
+
+    .survey-section{
+        padding: 35px 30px;
+    }
+
+    .survey{
+        justify-content: center;
+    }
+
+    .survey-input{
+        max-width: 100%;
+    }
+
+    .form-phone{
+        display: none;
+    }
+
+    .survey-ready-input{
+        max-width: 100%;
+    }
+
+    .survey-ready-submit{
+        max-width: 100%;
+    }
+
+    .final-h{
+        font-size: 24px;
+    }
+
+    .final-s{
+        font-size: 16px;
+    }
+}
+@media screen and (max-width:450px) {
+    .catalog{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .matching{
+        max-width: 80%;
+        margin-bottom: 40px;
+    }
+
+    .cards{
+        flex-direction: column;
+        margin-right: 0px;
+    }
+
+    .about{
+        justify-content: center;
+    }
+
+    .about-section{
+        max-width: 90%;
+    }
+}
+@media screen and (max-width:405px) {
+    .main-h{
+        font-size: 26px;
+    }
+
+    .buy-button{
+        text-align: center;
+        padding: 10px;
+    }
+
+    .survey-text{
+        max-width: 100%;
+    }
+
+    .survey-section{
+        padding: 35px 30px;
+    }
+
+    .survey-ready-form{
+        padding: 45px 6px;
+    }
+
+    .final-h{
+        font-size: 26px;
+    }
+
+    .final-s{
+        font-size: 17px;
+    }
+
+    .feedback-h{
+        font-size: 25px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .modal-order{
+        max-width: 400px;
+    }
+
+    .modal-make-order{
+        max-width: 390px;
+    }
+
+    .make-order-submit{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:420px) {
+    .modal-order {
+        max-width: 350px;
+    }
+
+    .modal-make-order {
+        max-width: 320px;
+    }
+
+    .make-order-submit {
+        width: 100%;
     }
 }

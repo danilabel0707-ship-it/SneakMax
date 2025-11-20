@@ -239,6 +239,12 @@ document.getElementById('basket').addEventListener('click', function(){
     BODY.classList.toggle('overflow');
 })
 
+document.getElementById('basket1').addEventListener('click', function(){
+    ORDER_MODAL.classList.replace('hide', 'flex');
+    BODY.classList.toggle('overflow');
+})
+
+
 document.getElementById('close-order-modal').addEventListener('click', function(){
     ORDER_MODAL.classList.replace('flex', 'hide');
     BODY.classList.remove('overflow');
