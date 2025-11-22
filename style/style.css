@@ -1062,7 +1062,8 @@ footer{
 } 
 
 .modal-main-img{
-    width: 45%;
+    width: 100%;
+    margin-bottom: 15px;
 }
 
 .art-s{
@@ -1072,6 +1073,9 @@ footer{
 }
 
 .modal-order-space{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 /* .modal-order-h {
@@ -1123,11 +1127,14 @@ footer{
     border: 1px solid #ab2525;
 }
 
+.modal-size{
+    width: 55%;
+}
+
 .modal-prices{
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    margin-bottom: 85px;
 }
 
 .curr-price{
@@ -1148,6 +1155,7 @@ footer{
     color: #FFFFFF;
     border: 0px;
     border-radius: 4px;
+    margin-bottom: 15px;
 }
 
 .modal-order-b:hover {
@@ -1170,7 +1178,6 @@ footer{
 .modal-imgs{
     display: flex;
     justify-content: space-between;
-    width: 47%;
 }
 
 .modal-imgs > img{
@@ -1179,10 +1186,10 @@ footer{
 }
 
 .modal-advs{
-    margin-left: 35px;
-    width: 55%;
+    width: 50%;
     display: flex;
     flex-direction: column;
+    /* margin-left: 20px; */
 }
 
 .modal-adv{
@@ -1212,10 +1219,9 @@ footer{
 }
 
 .charact{
-    width: 50%;
-    margin-left: 30px;
     display: flex;
     flex-direction: column;
+    margin-left: 20px;
 }
 
 .overflow{
@@ -1942,4 +1948,14 @@ footer{
     .make-order-submit {
         width: 100%;
     }
+}
+
+.abc{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.stats{
+    /* margin-left: 20px; */
 }
