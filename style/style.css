@@ -1434,6 +1434,11 @@ footer{
     padding-right: 15px;
 }
 
+.make-order-sneakers-item:hover{
+    background-color: #CCD9F233;
+    transition-duration: 0.3s;
+}
+
 .make-order-sneakers-item-img {
     max-width: 80px;
     max-height: 80px;
@@ -1581,6 +1586,7 @@ footer{
 .burger-basket{
     display: flex;
     justify-content: space-between;
+    margin-bottom: 10px;
 }
 
 .burger{
@@ -1590,6 +1596,10 @@ footer{
 .burger-list {
     display: flex;
     flex-direction: column;
+}
+
+#errorNext{
+    color: red;
 }
 
 @media screen and (max-width:1200px){
@@ -1809,6 +1819,12 @@ footer{
     .final-s{
         font-size: 16px;
     }
+
+    .card-button > img{
+    padding: 13px;
+    height: 60px;
+    width: 60px;
+    }
 }
 @media screen and (max-width:450px) {
     .catalog{
@@ -1833,6 +1849,29 @@ footer{
 
     .about-section{
         max-width: 90%;
+    }
+
+    .team-h{
+        text-align: center;
+    }
+    
+    .team{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .team > div{
+        max-width: 60%;
+    }
+
+    .team-s1{
+        text-align: center;
+        padding: 5px 0px;
+    }
+
+    .team-s2{
+        text-align: center;
+        display: block;
     }
 }
 @media screen and (max-width:405px) {
@@ -1868,6 +1907,12 @@ footer{
     .feedback-h{
         font-size: 25px;
         text-align: center;
+    }
+
+    .card-button > img{
+    padding: 20px;
+    height: 90px;
+    width: 90px;
     }
 }
 

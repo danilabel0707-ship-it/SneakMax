@@ -141,7 +141,7 @@ NEXT_STEP.addEventListener('click', function(){
     const hasText = TEXT.length > 0 && TEXT[0].value.trim() !== "";
     let isChecked = false;
     let isChecked2 = false;
-    
+    const ERROR_NEXT = document.getElementById("errorNext");
     function isCHECKED(){
         CHECKBOXES.forEach(choice => {
             if(choice.checked !== false){
@@ -156,13 +156,15 @@ NEXT_STEP.addEventListener('click', function(){
             }
         });
     }
-    isCHECKED();
+    ERROR_NEXT.textContent = "";
     if(page === 1){
+        isCHECKED();
         if(isChecked === false){
             NEXT_STEP.classList.toggle('next-step-disabled');
             setTimeout(() => {
                 NEXT_STEP.classList.remove('next-step-disabled');
             }, 100)
+            ERROR_NEXT.textContent = "Сделайте выбор";
         }
         else{
             nextStep()
@@ -173,7 +175,8 @@ NEXT_STEP.addEventListener('click', function(){
             NEXT_STEP.classList.toggle('next-step-disabled');
             setTimeout(() => {
                 NEXT_STEP.classList.remove('next-step-disabled');
-            }, 100)
+            }, 100);
+            ERROR_NEXT.textContent = "Сделайте выбор";
         }
         else{
             nextStep()
@@ -276,18 +279,30 @@ document.getElementById('make-order-send').addEventListener('submit', function(e
     let hasErrors = false;
     
     if(USER_NAME === ''){
+        INPUT[0].style.margin = "0px";
         ERROR_1.textContent = 'Введите имя';
         hasErrors = true;
     }
+    else{
+        INPUT[0].style.margin= "0px 0px 10px 0px";
+    }
     
     if (PHONE === ''){
+        INPUT[1].style.margin = "0px";
         ERROR_2.textContent = 'Введите номер телефона';
         hasErrors = true;
     }
+    else{
+        INPUT[1].style.margin= "0px 0px 10px 0px";
+    }
     
     if (EMAIL === '') {
+        INPUT[2].style.margin = "0px";
         ERROR_3.textContent = 'Введите почту';
         hasErrors = true;
+    }
+    else{
+        INPUT[2].style.margin= "0px 0px 10px 0px";
     }
     
     if(hasErrors){
