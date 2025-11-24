@@ -235,6 +235,10 @@ document.getElementById('close-modal').addEventListener('click', function(){
     MODAL.classList.replace('flex', 'hide');
     BODY.classList.remove('overflow');
 })
+document.getElementById('close-modal-mobile').addEventListener('click', function(){
+    MODAL.classList.replace('flex', 'hide');
+    BODY.classList.remove('overflow');
+})
 
 const ORDER_MODAL = document.getElementById('order-modal');
 document.getElementById('basket').addEventListener('click', function(){

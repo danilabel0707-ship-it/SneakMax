@@ -1095,10 +1095,11 @@ footer{
     display: flex;
     justify-content: space-between;
     width: 100%;
-    gap: 35px;
+    /* gap: 35px; */
 }
 
-.stars{
+.stars,
+.stars2{
     display: flex;
     margin-bottom: 20px;
 }
@@ -1182,7 +1183,7 @@ footer{
 
 .modal-imgs > img{
     width: 60px;
-    height: 70px;
+    /* height: 70px; */
 }
 
 .modal-advs{
@@ -1238,7 +1239,8 @@ footer{
     color: #444B58;
 }
 
-.art-close{
+.art-close,
+.art-close2{
     display: flex;
     justify-content: space-between;
 }
@@ -1305,7 +1307,8 @@ footer{
     margin-left: 15px;
 }
 
-.modal-order-sneakers-h{
+.modal-order-sneakers-h,
+.modal-order-sneakers-h2{
     font-size: 24px;
     line-height: 140%;
     color: #444B58;
@@ -1608,6 +1611,17 @@ footer{
     color: red;
 }
 
+.img-space {
+    display: flex;
+    flex-direction: column;
+    width: 42%;
+    margin-right: 3%;
+}
+
+.mobile-modal{
+    display: none;
+}
+
 @media screen and (max-width:1200px){
     .container{
         max-width: 1000px;
@@ -1639,6 +1653,10 @@ footer{
 
     .grid-img{
         height: 159px;
+    }
+
+    .buy-modal{
+        max-width: 1000px;
     }
 }
 
@@ -1950,12 +1968,93 @@ footer{
     }
 }
 
-.abc{
-    display: flex;
-    flex-direction: column;
-    width: 45%;
+@media screen and (max-width:1070px) {
+    .buy-modal{
+        max-width: 800px;
+    }
+
+    .modal-imgs{
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .modal-imgs > img {
+        margin-right: 10px;
+        margin-bottom: 10px;
+    }
 }
 
-.stats{
-    /* margin-left: 20px; */
+@media screen and (max-width:820px) {
+    .buy-modal {
+        max-width: 500px;
+    }
+
+    .img-order{
+        display: block;
+    }
+
+    .img-space{
+        width: 100%;
+    }
+
+    .modal-size{
+        width: 100%;
+    }
+
+    .mobile-modal{
+        display: block;
+    }
+    
+    .art-close,
+    .modal-order-sneakers-h,
+    .stars{
+        display: none;
+    }
+
+    .modal-order-sneakers-h2{
+        width: 100%;
+    }
+
+    .discr{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .buy-modal {
+        max-width: 340px;
+        padding: 30px;
+    }
+
+    .art-close2{
+        font-size: 13px;
+    }
+
+    .modal-ul{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .modal-ul > li {
+        margin-right: 5px;
+        margin-bottom: 5px;
+    }
+
+    .modal-advs{
+        width: 100%;
+    }
+
+    .modal-discription {
+        display: block;
+    }
+
+    .charact{
+        margin-left: 0px;
+        margin-top: 15px;
+    }
+
+    .modal-s {
+        font-weight: 700;
+    }
 }
