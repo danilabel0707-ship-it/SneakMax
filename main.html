@@ -63,7 +63,7 @@
                     <div class="modal-basket-sneakers-order">
                         <div class="modal-sneakers">
                             <div class="modal-order-img-price">
-                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <img class="modal-sneakers-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div class="modal-basket-name-price">
                                     <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
                                     <span class="modal-order-s">8 678 ₽</span>
@@ -73,7 +73,7 @@
                         </div>
                         <div class="modal-sneakers">
                             <div class="modal-order-img-price">
-                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <img class="modal-sneakers-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div class="modal-basket-name-price">
                                     <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
                                     <span class="modal-order-s">8 678 ₽</span>
@@ -83,7 +83,7 @@
                         </div>
                         <div class="modal-sneakers">
                             <div class="modal-order-img-price">
-                                <img class="modal-sneakers-img" src="img/card-1.png" alt="sneakers">
+                                <img class="modal-sneakers-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div class="modal-basket-name-price">
                                     <h3 class="modal-order-sneakers-h3">Женские кроссовки Puma Force 1 Shadow</h3>
                                     <span class="modal-order-s">8 678 ₽</span>
@@ -127,7 +127,7 @@
                     <div id="make-order-sneakers-list" class="make-order-sneakers-list hide">
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
-                                <img class="make-order-sneakers-item-img" src="img/card-1.png" alt="sneakers">
+                                <img class="make-order-sneakers-item-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div>
                                     <h4 class="make-order-h4">Женские кроссовки Puma Force 1 Shadow</h4>
                                     <span>190 789 ₽</span>
@@ -137,7 +137,7 @@
                         </div>
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
-                                <img class="make-order-sneakers-item-img" src="img/card-1.png" alt="sneakers">
+                                <img class="make-order-sneakers-item-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div>
                                     <h4 class="make-order-h4">Женские кроссовки Puma Force 1 Shadow</h4>
                                     <span>190 789 ₽</span>
@@ -147,7 +147,7 @@
                         </div>
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
-                                <img class="make-order-sneakers-item-img" src="img/card-1.png" alt="sneakers">
+                                <img class="make-order-sneakers-item-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div>
                                     <h4 class="make-order-h4">Женские кроссовки Puma Force 1 Shadow</h4>
                                     <span>190 789 ₽</span>
@@ -157,7 +157,7 @@
                         </div>
                         <div class="make-order-sneakers-item">
                             <div class="make-order-m-d">
-                                <img class="make-order-sneakers-item-img" src="img/card-1.png" alt="sneakers">
+                                <img class="make-order-sneakers-item-img" src="img/cards/card-1.png" alt="sneakers">
                                 <div>
                                     <h4 class="make-order-h4">Женские кроссовки Puma Force 1 Shadow</h4>
                                     <span>190 789 ₽</span>
@@ -243,7 +243,51 @@
                         </form>
                     </div>
                     <div class="cards">
+                        <?php
+                            $host = "localhost";
+                            $user = "root";
+                            $pass = "";
+                            $db_name = "SneakMax";
+                            $connection = mysqli_connect($host, $user, $pass, $db_name);
+
+                            if (mysqli_connect_errno()) {
+                                die("Data Base connection failed: " . mysqli_connect_error() . " (" . mysqli_connect_errno() . ")");
+                            } else {
+                                # echo "Connection = success!\n" . mysqli_get_host_info($connection) . "<br />";
+                            }
+
+                            $query = "SELECT * FROM sneakers";
+                            $request = mysqli_query($connection, $query);
+                            $db_data = [];
+                            
+                            while($response = mysqli_fetch_assoc($request)){
+                                $db_data[] = $response;
+                            }
+                            # var_dump($db_data);
+                        ?>
+                        <?php foreach($db_data as $card_item): ?>
                         <div class="card">
+                             <div class="card-image">
+                                <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['title']; ?>">
+                                <div class="card-buttons">
+                                    <button id="open-modal" class="card-button" data-id="<?php echo $card_item['id']; ?>">
+                                        <img src="img/card-buttons/Show.svg" alt="">
+                                    </button>
+                                    <button class="card-button">
+                                        <img src="img/card-buttons/basket.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                            <span>
+                                <?php echo $card_item['title']?>
+                            </span>
+                            <span>
+                                <?php echo $card_item['price']?> р
+                                
+                            </span>
+                        </div>
+                        <?php endforeach;?>
+                        <!-- <div class="card">
                             <div class="card-image">
                                 <img src="img/card-1.png" alt="">
                                 <div class="card-buttons">
@@ -332,7 +376,7 @@
                             </div>
                             <span>Кроссовки Nike Air Force 1 '07 QS</span>
                             <span>11 000 р</span>
-                        </div>
+                        </div> -->
                         <div class="show-more">
                             <button class="show-button">Показать еще</button>
                         </div>
@@ -358,14 +402,14 @@
 
                         <div class="img-order">
                             <div class="img-space">
-                                <img class="modal-main-img" src="img/card-1.png" alt="">
+                                <img class="modal-main-img" src="img/cards/card-1.png" alt="">
                                 <div class="modal-imgs">
-                                    <img src="img/card-1.png" alt="sneakers">
-                                    <img src="img/card-1.png" alt="sneakers">
-                                    <img src="img/card-1.png" alt="sneakers">
-                                    <img src="img/card-1.png" alt="sneakers">
-                                    <img src="img/card-1.png" alt="sneakers">
-                                    <img src="img/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
+                                    <img src="img/cards/card-1.png" alt="sneakers">
                                 </div>
                             </div>
                             <div class="modal-order-space modal-size">
@@ -400,7 +444,7 @@
                                 </div>
 
                                 <div class="modal-advs">
-                                    <button class="modal-order-b">Заказать</button>
+                                    <button id="make_order" class="modal-order-b">Заказать</button>
                                     <span class="modal-adv">Бесплатная доставка до двери</span>
                                     <span class="modal-adv">Оплата заказа при получении</span>
                                     <span class="modal-adv">Обмен в течении двух недель</span>

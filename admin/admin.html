@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="style/admin_style.css">
+</head>
+<body>
+    <header class="admin_nav">
+        <div class="container">
+            <h1 class="nav_h">Админ</h1>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <div class="admin_menu">
+                <div class="admin_form_space">
+                    <h1 class="form_h">Добавление новой карточки</h1>
+                    <form class="admin_form" action="admin.php" method="POST">
+                        <input id="title" name="bd_title" class="admin_input" type="text" placeholder="Название">
+                        <div class="error"></div>
+                        <input id="price" name="bd_price" class="admin_input" type="text" placeholder="Цена">
+                        <div class="error"></div>
+                        <input id="size" name="bd_size" class="admin_input" type="text" placeholder="Размер">
+                        <div class="error"></div>
+                        <input id="description" name="bd_description" class="admin_input" type="text" placeholder="Описание">
+                        <div class="error"></div>
+                        <input id="characteristics" name="bd_characteristics" class="admin_input" type="text" placeholder="Характеристики">
+                        <div class="error"></div>
+                        <input id="article" name="bd_article" class="admin_input" type="text" placeholder="Артикул">
+                        <div class="error"></div>
+                        <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения">
+                        <div class="error"></div>
+                        <input id="gender" name="bd_gender" class="admin_input" type="text" placeholder="Пол">
+                        <div class="error"></div>
+                        <button class="form_sumbit" type="submit">Создать</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <?php
+        $host = "localhost";
+        $user = "root";
+        $pass = "";
+        $db_name = "SneakMax";
+        $connection = mysqli_connect($host, $user, $pass, $db_name);
+
+        if (mysqli_connect_errno()) {
+            die("Data Base connection failed: " . mysqli_connect_error() . " (" . mysqli_connect_errno() . ")");
+        } else {
+            # echo "Connection = success!\n" . mysqli_get_host_info($connection) . "<br />";
+        }
+
+        $query = "SELECT * FROM sneakers";
+        $request = mysqli_query($connection, $query);
+        $db_data = [];
+
+        while ($response = mysqli_fetch_assoc($request)) {
+            $db_data[] = $response;
+        }
+        ?>
+        <div class="container">
+            <div class="cards">
+                <?php foreach($db_data as $card_item): ?>
+                <div class="card">
+                    <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['title']; ?>">
+                    Цена:<?php echo $card_item['price'] ?> <br>
+                    Название:<?php echo $card_item['title'] ?><br>
+                    Описание:<?php echo $card_item['description'] ?><br>
+                    Характеристики:<?php echo $card_item['characteristics'] ?><br>
+                    Артикул:<?php echo $card_item['article'] ?><br>
+                    Размер:<?php echo $card_item['size'] ?><br>
+                    Путь:<?php echo $card_item['img'] ?><br>
+                    Пол:<?php echo $card_item['gender'] ?>
+                </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -222,11 +222,13 @@ document.getElementById('previous-button').addEventListener('click', function(){
     }
 })
 
-const OPEN_MODAL = document.getElementById('open-modal1');
+const OPEN_MODAL = document.getElementById('open-modal');
 const MODAL = document.getElementById('modal');
 const BODY = document.body;
 
 OPEN_MODAL.addEventListener('click', function(){
+    // const DATA = data-this.id;
+    // DATA.classList.replace('hide', 'flex');
     MODAL.classList.replace('hide', 'flex');
     BODY.classList.toggle('overflow');
 })
@@ -245,6 +247,11 @@ document.getElementById('basket').addEventListener('click', function(){
     ORDER_MODAL.classList.replace('hide', 'flex');
     BODY.classList.toggle('overflow');
 })
+
+document.getElementById('make_order').addEventListener('click', function(){
+    ORDER_MODAL.classList.replace('hide', 'flex');
+})
+
 
 document.getElementById('basket1').addEventListener('click', function(){
     ORDER_MODAL.classList.replace('hide', 'flex');

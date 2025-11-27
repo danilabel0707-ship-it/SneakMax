@@ -1,0 +1,155 @@
+/* Указываем box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Убираем внутренние отступы */
+ul[class],
+ol[class] {
+    padding: 0;
+}
+
+/* Убираем внешние отступы */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul[class],
+ol[class],
+li,
+figure,
+figcaption,
+blockquote,
+dl,
+dd {
+    margin: 0;
+}
+
+/* Выставляем основные настройки по-умолчанию для body */
+body {
+    min-height: 100vh;
+    scroll-behavior: smooth;
+    text-rendering: optimizeSpeed;
+    line-height: 1.5;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Удаляем стандартную стилизацию для всех ul и il, у которых есть атрибут class*/
+ul[class],
+ol[class] {
+    list-style: none;
+}
+
+/* Элементы a, у которых нет класса, сбрасываем до дефолтных стилей */
+a:not([class]) {
+    text-decoration-skip-ink: auto;
+}
+
+/* Указываем понятную периодичность в потоке данных у article*/
+article>*+* {
+    margin-top: 1em;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+/* Наследуем шрифты для инпутов и кнопок */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+button{
+    user-select: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.admin_nav{
+    background-color: #484283;
+}
+
+.nav_h{
+    text-align: center;
+    color: white;
+    padding: 30px 0px;
+    font-weight: 1000;
+    letter-spacing: 10px;
+}
+
+input{
+    margin: 0px;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.admin_form{
+    display: flex;
+    flex-direction: column;
+}
+
+.admin_input {
+    border-radius: 4px;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.admin_menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.admin_form_space{
+    max-width: 30%;
+    border: 1px solid black;
+    padding: 30px;
+    box-shadow: 40px 5px 10px grey;;
+}
+
+.form_h {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form_sumbit{
+    border-radius: 4px;
+    background-color: #484283;
+    color: white;
+    padding: 10px;
+}
+
+.error{
+    color: red;
+    font-size: 10px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 5px 5px 10px grey;
+}

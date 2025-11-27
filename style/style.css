@@ -106,7 +106,7 @@ header {
 .fixed-nav {
     position: fixed;
     width: 100%;
-    z-index: 5;
+    z-index: 2;
 }
 
 .navbar1 {
@@ -167,7 +167,7 @@ header {
     background-color: #484283;
     padding: 70px;
     position: relative;
-    /* z-index: -2; */
+    z-index: -2;
 }
 
 .background-sneakmax{
@@ -253,6 +253,7 @@ header {
     max-width: 23%;
     height: 40%;
     margin-right: 20px;
+    margin-bottom: 20px;
 }
 
 .use-button{
@@ -411,6 +412,7 @@ header {
     border: 0px;
     border-radius: 4px;
     margin-bottom: 25px;
+    max-height: 67px;
 }
 
 .show-button:hover {
@@ -1048,7 +1050,7 @@ footer{
   left: 0;
   right: 0;
   background: rgba(0, 0, 0, 0.29);
-  z-index: 12;
+  z-index: 2;
 }
 
 .buy-modal{
