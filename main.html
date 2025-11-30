@@ -268,7 +268,7 @@
                         <?php foreach($db_data as $card_item): ?>
                         <div class="card">
                              <div class="card-image">
-                                <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['title']; ?>">
+                                <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['type'] ?> <?php echo $card_item['brand'] ?> <?php echo $card_item['name'] ?>">
                                 <div class="card-buttons">
                                     <button id="open-modal" class="card-button" data-id="<?php echo $card_item['id']; ?>">
                                         <img src="img/card-buttons/Show.svg" alt="">
@@ -279,11 +279,10 @@
                                 </div>
                             </div>
                             <span>
-                                <?php echo $card_item['title']?>
+                                <?php echo $card_item['type']?><?php echo $card_item['brand'] ?><?php echo $card_item['name'] ?>
                             </span>
                             <span>
                                 <?php echo $card_item['price']?> р
-                                
                             </span>
                         </div>
                         <?php endforeach;?>
@@ -292,81 +291,6 @@
                                 <img src="img/card-1.png" alt="">
                                 <div class="card-buttons">
                                     <button id="open-modal1" class="card-button">
-                                        <img src="img/card-buttons/Show.svg" alt="">
-                                    </button>
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/basket.svg" alt="">
-                                    </button>
-                                </div>
-                            </div>
-                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
-                            <span>11 000 р</span>
-                        </div>
-                        <div class="card">
-                            <div class="card-image">                        
-                                <img src="img/card-1.png" alt="">
-                                <div class="card-buttons">
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/Show.svg" alt="">
-                                    </button>
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/basket.svg" alt="">
-                                    </button>
-                                </div>
-                            </div>
-                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
-                            <span>11 000 р</span>
-                        </div>
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="img/card-1.png" alt="">
-                                <div class="card-buttons">
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/Show.svg" alt="">
-                                    </button>
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/basket.svg" alt="">
-                                    </button>
-                                </div>
-                            </div>
-                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
-                            <span>11 000 р</span>
-                        </div>
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="img/card-1.png" alt="">
-                                <div class="card-buttons">
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/Show.svg" alt="">
-                                    </button>
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/basket.svg" alt="">
-                                    </button>
-                                </div>
-                            </div>
-                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
-                            <span>11 000 р</span>
-                        </div>
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="img/card-1.png" alt="">
-                                <div class="card-buttons">
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/Show.svg" alt="">
-                                    </button>
-                                    <button class="card-button">
-                                        <img src="img/card-buttons/basket.svg" alt="">
-                                    </button>
-                                </div>
-                            </div>
-                            <span>Кроссовки Nike Air Force 1 '07 QS</span>
-                            <span>11 000 р</span>
-                        </div>
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="img/card-1.png" alt="">
-                                <div class="card-buttons">
-                                    <button class="card-button">
                                         <img src="img/card-buttons/Show.svg" alt="">
                                     </button>
                                     <button class="card-button">

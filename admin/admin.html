@@ -18,7 +18,11 @@
                 <div class="admin_form_space">
                     <h1 class="form_h">Добавление новой карточки</h1>
                     <form class="admin_form" action="admin.php" method="POST">
-                        <input id="title" name="bd_title" class="admin_input" type="text" placeholder="Название">
+                        <input id="type" name="bd_type" class="admin_input" type="text" placeholder="Тип">
+                        <div class="error"></div>
+                        <input id="brand" name="bd_brand" class="admin_input" type="text" placeholder="Бренд">
+                        <div class="error"></div>
+                        <input id="name" name="bd_name" class="admin_input" type="text" placeholder="Модель">
                         <div class="error"></div>
                         <input id="price" name="bd_price" class="admin_input" type="text" placeholder="Цена">
                         <div class="error"></div>
@@ -26,13 +30,17 @@
                         <div class="error"></div>
                         <input id="description" name="bd_description" class="admin_input" type="text" placeholder="Описание">
                         <div class="error"></div>
-                        <input id="characteristics" name="bd_characteristics" class="admin_input" type="text" placeholder="Характеристики">
-                        <div class="error"></div>
                         <input id="article" name="bd_article" class="admin_input" type="text" placeholder="Артикул">
                         <div class="error"></div>
                         <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения">
                         <div class="error"></div>
                         <input id="gender" name="bd_gender" class="admin_input" type="text" placeholder="Пол">
+                        <div class="error"></div>
+                        <input id="colors" name="bd_colors" class="admin_input" type="text" placeholder="Цвета">
+                        <div class="error"></div>
+                        <input id="compound" name="bd_compound" class="admin_input" type="text" placeholder="Состав">
+                        <div class="error"></div>
+                        <input id="country" name="bd_country" class="admin_input" type="text" placeholder="Страна">
                         <div class="error"></div>
                         <button class="form_sumbit" type="submit">Создать</button>
                     </form>
@@ -66,21 +74,34 @@
             <div class="cards">
                 <?php foreach($db_data as $card_item): ?>
                 <div class="card">
-                    <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['title']; ?>">
+                    <div class="delete-edit">
+                        <a href="admin_edit.html?id=<?php echo $card_item['id']; ?>" target="_blank">
+                            <img class="edit" src="img/edit.png" alt="edit">
+                        </a>
+                        <img src="../img/close.svg" alt="delete">
+                    </div>
+                    <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['type'] ?><?php echo $card_item['brand'] ?><?php echo $card_item['name'] ?>">
                     Цена:<?php echo $card_item['price'] ?> <br>
-                    Название:<?php echo $card_item['title'] ?><br>
+                    Название:<?php echo $card_item['type'] ?><?php echo $card_item['brand'] ?><?php echo $card_item['name'] ?><br>
                     Описание:<?php echo $card_item['description'] ?><br>
-                    Характеристики:<?php echo $card_item['characteristics'] ?><br>
+                    Характеристики: Пол: <?php echo $card_item['gender'] ?> <br> Состав: <?php echo $card_item['compound'] ?><br>
+                    Страна: <?php echo $card_item['country'] ?><br>
                     Артикул:<?php echo $card_item['article'] ?><br>
                     Размер:<?php echo $card_item['size'] ?><br>
                     Путь:<?php echo $card_item['img'] ?><br>
-                    Пол:<?php echo $card_item['gender'] ?>
                 </div>
                 <?php endforeach; ?>
             </div>
         </div>
 
     </section>
+    <footer class="admin_nav">
+        <div class="container">
+            <div class="footer">
+                <a class="logo_text" href="../main.html" target="_blank">SneakMax</a>
+            </div>
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>

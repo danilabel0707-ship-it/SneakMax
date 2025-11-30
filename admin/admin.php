@@ -12,18 +12,22 @@ if (mysqli_connect_errno()) {
 }
 
 if ($_SERVER["REQUEST_METHOD"] == "POST"){
-    $title = $_POST['bd_title'];
+    $type = $_POST['bd_type'];
+    $brand = $_POST['bd_brand'];
+    $name = $_POST['bd_name'];
     $price = $_POST['bd_price'];
     $size = $_POST['bd_size'];
     $description = $_POST['bd_description'];
-    $characteristics = $_POST['bd_characteristics'];
     $article = $_POST['bd_article'];
     $img = $_POST['bd_img'];
     $gender = $_POST['bd_gender'];
+    $colors = $_POST['bd_colors'];
+    $country = $_POST['bd_country'];
+    $compound = $_POST['bd_compound'];
 }
 
-$query = "INSERT INTO sneakers (title, price, size, description, characteristics, article, img, gender) 
-          VALUES ('$title', $price, '$size', '$description', '$characteristics', '$article', '$img', '$gender')";
+$query = "INSERT INTO sneakers (type, brand, name, price, size, description, article, img, gender, country, compound, colors) 
+          VALUES ('$type', '$brand', '$name', $price, '$size', '$description', '$article', '$img', '$gender', '$country', '$compound', '$colors')";
 
 if (mysqli_query($connection, $query)) {
     echo "Карточка добавлена!";

@@ -112,6 +112,7 @@ input{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    margin: 20px 0px;
 }
 
 .admin_form_space{
@@ -133,6 +134,15 @@ input{
     padding: 10px;
 }
 
+.form_sumbit:hover{
+    background-color: #262154;
+    transition-duration: 0.4s;
+}
+    
+.form_sumbit:active{
+    background-color: #0d0930;
+}
+
 .error{
     color: red;
     font-size: 10px;
@@ -140,8 +150,10 @@ input{
 
 .cards{
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
 }
 
 .card{
@@ -152,4 +164,29 @@ input{
     margin-bottom: 20px;
     border-radius: 4px;
     box-shadow: 5px 5px 10px grey;
+    max-width: 30%;
+    width: 360px;
+}
+
+.logo_text{
+    font-weight: 1000;
+    font-size: 50px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer{
+    padding: 30px 0;
+    text-align: center;
+}
+
+.edit {
+    width: 25px;
+    height: 25px;
+}
+
+.delete-edit{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
 }
