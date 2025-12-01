@@ -34,7 +34,19 @@
                         <div class="error"></div>
                         <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения">
                         <div class="error"></div>
-                        <input id="gender" name="bd_gender" class="admin_input" type="text" placeholder="Пол">
+                        <fieldset class="fieldset_radio">
+                            <legend class="gender-h">Пол</legend>
+                            <div class="radio-gender">
+                                <div>
+                                    <input id="gender1" class="radio-input" name="bd_gender" value="female" type="radio" checked>
+                                    <label for="gender1">Женский</label>
+                                </div>
+                                <div>
+                                    <input id="gender2" class="radio-input" name="bd_gender" value="male" type="radio">
+                                    <label for="gender2">Мужской</label>
+                                </div>
+                            </div>
+                        </fieldset>
                         <div class="error"></div>
                         <input id="colors" name="bd_colors" class="admin_input" type="text" placeholder="Цвета">
                         <div class="error"></div>
@@ -71,6 +83,7 @@
         }
         ?>
         <div class="container">
+            <h2 class="all-cards-h">Все карточки</h2>
             <div class="cards">
                 <?php foreach($db_data as $card_item): ?>
                 <div class="card">
@@ -78,7 +91,14 @@
                         <a href="admin_edit.html?id=<?php echo $card_item['id']; ?>" target="_blank">
                             <img class="edit" src="img/edit.png" alt="edit">
                         </a>
-                        <img src="../img/close.svg" alt="delete">
+                        <div class="delete_zone">
+                            <a class="delete_img" target="_blank" href="admin_delete.php?id=<?php echo $card_item['id']; ?>">
+                                <img src="../img/close.svg" alt="delete">
+                            </a>
+                            <div class="delete_tooltip">
+                                <span>Удаление карточки</span>
+                            </div>
+                        </div>
                     </div>
                     <img src="<?php echo $card_item['img']; ?>" alt="<?php echo $card_item['type'] ?><?php echo $card_item['brand'] ?><?php echo $card_item['name'] ?>">
                     Цена:<?php echo $card_item['price'] ?> <br>

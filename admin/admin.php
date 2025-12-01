@@ -20,7 +20,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST"){
     $description = $_POST['bd_description'];
     $article = $_POST['bd_article'];
     $img = $_POST['bd_img'];
-    $gender = $_POST['bd_gender'];
+    if (isset($_POST["bd_gender"])){
+        $gender = $_POST['bd_gender'];
+    }
     $colors = $_POST['bd_colors'];
     $country = $_POST['bd_country'];
     $compound = $_POST['bd_compound'];

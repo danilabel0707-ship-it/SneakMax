@@ -275,46 +275,25 @@ document.getElementById('close-make-order').addEventListener('click', function()
 })
 
 document.getElementById('make-order-send').addEventListener('submit', function(event){
-    const USER_NAME = document.getElementById('make-order-username').value.trim();
-    const EMAIL = document.getElementById('make-order-email').value.trim();
-    const PHONE = document.getElementById('make-order-phone').value.trim();
-    const ERROR_1 = document.getElementById('make-order-error1');
-    const ERROR_2 = document.getElementById('make-order-error2');
-    const ERROR_3 = document.getElementById('make-order-error3');
-    const INPUT = document.querySelectorAll('.make-order-form-input')
-
-    ERROR_1.textContent = '';
-    ERROR_2.textContent = '';
-    ERROR_3.textContent = '';
-    
+    const ERRORS = document.querySelectorAll('.error_inp');
+    const INPUT = document.querySelectorAll('.make-order-form-input');
     let hasErrors = false;
-    
-    if(USER_NAME === ''){
-        INPUT[0].style.margin = "0px";
-        ERROR_1.textContent = 'Введите имя';
-        hasErrors = true;
-    }
-    else{
-        INPUT[0].style.margin= "0px 0px 10px 0px";
-    }
-    
-    if (PHONE === ''){
-        INPUT[1].style.margin = "0px";
-        ERROR_2.textContent = 'Введите номер телефона';
-        hasErrors = true;
-    }
-    else{
-        INPUT[1].style.margin= "0px 0px 10px 0px";
-    }
-    
-    if (EMAIL === '') {
-        INPUT[2].style.margin = "0px";
-        ERROR_3.textContent = 'Введите почту';
-        hasErrors = true;
-    }
-    else{
-        INPUT[2].style.margin= "0px 0px 10px 0px";
-    }
+
+    ERRORS.forEach(err => {
+        err.textContent = "";
+    });
+
+    INPUT.forEach((inp, index) => {
+        if (inp.value.trim() === ""){
+            hasErrors = true;
+            ERRORS[index].textContent = 'Обязательно для заполнения';
+            inp.style.border = "1px solid red";
+            inp.style.margin = "0px";
+        } else {
+            inp.style.border = "1px solid #ccc";
+            inp.style.margin = "0px 0px 10px 0px";
+        }
+    });
     
     if(hasErrors){
         event.preventDefault();
@@ -337,3 +316,49 @@ const BURGER_LIST = document.getElementById('burger-list')
 document.getElementById("burger").addEventListener('click', function(){
     BURGER_LIST.classList.toggle('burger-list');
 });
+
+//input-range
+const minRange = document.getElementById('range-min');
+const maxRange = document.getElementById('range-max');
+const minPrice = document.getElementById('min-price');
+const maxPrice = document.getElementById('max-price');
+function InputRange() {
+    let minVal = parseInt(minRange.value);
+    let maxVal = parseInt(maxRange.value);
+    
+    if (minVal >= maxVal) {
+        minVal = maxVal - 1000;
+        minRange.value = minVal;
+    }
+    
+    minPrice.value = formatPrice(minVal);
+    maxPrice.value = formatPrice(maxVal);
+}
+
+function InputText() {
+    let minVal = parseInt(minPrice.value);
+    let maxVal = parseInt(maxPrice.value);
+    
+    if (minVal >= maxVal) {
+        minVal = maxVal - 1000;
+        minPrice.value = formatPrice(minVal);
+    }
+    
+    minRange.value = minVal;
+    maxRange.value = maxVal;
+}
+
+function formatPrice(price) {
+    return price.toString();
+}
+
+minRange.addEventListener('input', InputRange);
+maxRange.addEventListener('input', InputRange);
+
+minPrice.addEventListener('input', InputText);
+maxPrice.addEventListener('change', InputText);
+maxPrice.addEventListener('blur', function() {
+    this.value = formatPrice(parseInt(this.value));
+});
+
+InputRange();

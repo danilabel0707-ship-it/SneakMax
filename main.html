@@ -169,11 +169,11 @@
                 </div>
                 <form id="make-order-send" class="make-order-form" action="">
                     <input id="make-order-username" class="make-order-form-input" type="text" placeholder="Ваше имя">
-                    <div id="make-order-error1" class="error"></div>
+                    <div id="make-order-error1" class="error_inp"></div>
                     <input id="make-order-phone" type="tel" class="make-order-form-input" placeholder="Номер телефона">
-                    <div id="make-order-error2" class="error"></div>
+                    <div id="make-order-error2" class="error_inp"></div>
                     <input id="make-order-email" class="make-order-form-input" type="email" placeholder="E-mail">
-                    <div id="make-order-error3" class="error"></div>
+                    <div id="make-order-error3" class="error_inp"></div>
                     <button class="make-order-submit" type="submit">Оформить заказ</button>
                 </form>
             </div>
@@ -205,10 +205,16 @@
                         <h3 class="match-h">Подбор по параметрам</h3>
                         <form action="">
                             <div class="price">
-                                <span>Цена, руб</span>
-                                <div class="price-scroll">
-                                    <input class="price-box" type="number" value="0">
-                                    <input class="price-box" type="number" value="100000">
+                                <div class="price-filter">
+                                    <span class="price-filter-text">Цена, руб</span>
+                                    <div class="price-inputs">
+                                        <input type="text" class="price-input" id="min-price" value="0">
+                                        <input type="text" class="price-input" id="max-price" value="100000">
+                                    </div>
+                                    <div class="price-scroll">
+                                        <input type="range" min="0" max="50000" value="0" class="range-slider" id="range-min">
+                                        <input type="range" min="50000" max="100000" value="100000" class="range-slider" id="range-max">
+                                    </div>
                                 </div>
                                 <div class="m-f">
                                     <span>Пол</span>
@@ -279,7 +285,7 @@
                                 </div>
                             </div>
                             <span>
-                                <?php echo $card_item['type']?><?php echo $card_item['brand'] ?><?php echo $card_item['name'] ?>
+                                <?php echo $card_item['type']; ?> <?php echo $card_item['brand']; ?><?php echo $card_item['name']; ?>
                             </span>
                             <span>
                                 <?php echo $card_item['price']?> р
@@ -688,7 +694,7 @@
                             <h2 class="feedback-h">Есть вопросы?</h2>
                             <span class="feedback-s">Заполните форму и наш менеджер свяжется с вами</span>
                         </div>
-                        <form class="form" id="activeForm2" action="script/form2.php" method="POST">
+                        <form class="form" id="activeForm2" action="script/form_mailer.php" method="POST">
                             <input class="form-label" type="text" name="username" id="username2" placeholder="Ваше имя">
                             <div id="error3" class="error"></div>
                             <input class="form-label" type="tel" name="tel" id="tel" placeholder="Номер телефона">

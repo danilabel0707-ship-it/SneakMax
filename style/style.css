@@ -306,13 +306,60 @@ header {
     justify-content: space-between;
 }
 
-.price-box{
-    width: 30%
+.price-filter-text{
+    margin-bottom: 20px;
+    display: inline-block;
 }
 
-.price-box::-webkit-outer-spin-button {
+.price-filter{
+    margin-top: 10px;
+    position: relative;
+}
+
+.price-inputs{
+    display: flex;
+    position: absolute;
+    top: 31px;
+}
+
+.price-input{
+    width: 50%;
+    background-color: #FFF4EE;
+    border: 1px #B2B5BB solid;
+    border-radius: 4px;
+}
+
+.range-slider{
+    width: 100%;
+    background-color: #FFF4EE;
+    margin-top: 5px;
+}
+
+.range-slider::-webkit-slider-runnable-track {
+    box-sizing: border-box;
+    height: 3px;
+    background-color: #444B58;
+}
+
+.range-slider::-moz-range-track {
+    height: 3px;
+    background-color: #444B58;
+}
+
+.range-slider::-webkit-slider-thumb {
     -webkit-appearance: none;
-    margin: 0;
+    width: 3px;
+    height: 20px;
+    background: #444B58;
+    border: none;
+}
+
+.range-slider::-moz-range-thumb {
+    width: 3px;
+    height: 20px;
+    background: #444B58;
+    cursor: pointer;
+    border: none;
 }
 
 .checkbox{
@@ -983,7 +1030,8 @@ a:hover svg path[fill="#0E5A4C"] {
     margin-top: 30px;
 }
 
-.error{
+.error,
+.error_inp{
     color: red;
 }
 

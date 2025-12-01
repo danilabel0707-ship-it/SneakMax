@@ -107,6 +107,62 @@ input{
     padding: 5px;
 }
 
+.radio-gender{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+.radio-input{
+    -webkit-appearance: none;
+    border-radius: 50%;
+    border: 1px black solid;
+    height: 15px;
+    width: 15px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.radio-input:checked{
+    background-color: #484283;
+    padding: 2px;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
+}
+
+.fieldset_radio{
+    margin-bottom: 15px;
+}
+
+.delete_zone{
+    position: relative;
+}
+
+.delete_tooltip{
+    visibility: hidden;
+    position: absolute;
+    border-radius: 4px;
+    opacity: 0;
+    padding: 10px;
+    border: 1px black solid;
+    top: -70px;
+    left: 20px;
+    background-color: #fff;
+}
+
+.delete_img:hover + .delete_tooltip{
+    visibility: visible;
+    opacity: 1;
+    transition-duration: 0.5s;
+}
+
+.gender-h{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
 .admin_menu{
     display: flex;
     justify-content: center;
@@ -150,7 +206,7 @@ input{
 
 .cards{
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between;
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 30px;
@@ -189,4 +245,47 @@ input{
     display: flex;
     justify-content: space-between;
     margin-bottom: 20px;
+}
+
+.all-cards-h{
+    text-align: center;
+    font-size: 35px;
+}
+
+@media screen and (max-width:1200px) {
+    .container{
+        max-width: 700px;
+    }
+
+    .admin_form_space{
+        max-width: 60%;
+    }
+
+    .card{
+        max-width: 49%;
+    }
+}
+
+@media screen and (max-width:750px) {
+    .container {
+        max-width: 350px;
+    }
+
+    .admin_form_space{
+        max-width: 100%;
+    }
+
+    .card{
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width:370px) {
+    .container{
+        max-width: 250px;
+    }
+
+    .logo_text{
+        font-size: 40px;
+    }
 }
