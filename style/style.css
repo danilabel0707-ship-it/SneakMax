@@ -300,7 +300,32 @@ header {
     margin-top: 15px;
 }
 
-.price-scroll,
+.price-scroll {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+
+.slider-track {
+    position: absolute;
+    height: 4px;
+    width: 100%;
+    background: #e0e0e0;
+    border-radius: 2px;
+    pointer-events: none;
+}
+
+.slider-track::before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    background: #444B58;
+    border-radius: 2px;
+    left: 0%;
+    right: 0%;
+}
+
 .gender-place{
     display: flex;
     justify-content: space-between;
@@ -319,7 +344,7 @@ header {
 .price-inputs{
     display: flex;
     position: absolute;
-    top: 31px;
+    top: 24px;
 }
 
 .price-input{
@@ -327,23 +352,50 @@ header {
     background-color: #FFF4EE;
     border: 1px #B2B5BB solid;
     border-radius: 4px;
+    height: 40px;
 }
 
-.range-slider{
+.range-slider {
+    position: absolute;
     width: 100%;
-    background-color: #FFF4EE;
-    margin-top: 5px;
+    height: 4px;
+    background: none;
+    pointer-events: none;
+    -webkit-appearance: none;
+    margin: 0;
+    padding: 0;
+}
+
+.range-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #444B58;
+    cursor: pointer;
+    pointer-events: all;
+    position: relative;
+    z-index: 3;
+}
+
+.range-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #444B58;
+    cursor: pointer;
+    pointer-events: all;
+    position: relative;
+    z-index: 3;
 }
 
 .range-slider::-webkit-slider-runnable-track {
-    box-sizing: border-box;
-    height: 3px;
-    background-color: #444B58;
+    height: 4px;
+    background: transparent;
 }
 
 .range-slider::-moz-range-track {
-    height: 3px;
-    background-color: #444B58;
+    height: 4px;
+    background: transparent;
+    border: none;
 }
 
 .range-slider::-webkit-slider-thumb {
@@ -377,6 +429,10 @@ header {
     border: 1px solid #DBBBA9;
     width: 33%;
     text-align: center;
+}
+
+.size-place-box-active{
+    background-color: #f5dfd5;
 }
 
 .size-place-box:hover{
@@ -935,6 +991,10 @@ header {
     box-shadow: 0.3em 0.3em 1em rgba(0, 0, 0, 0.3);;
 }
 
+.office-button:hover{
+    transform: scale(1.1);
+}
+
 .phonenumber{
     color: #444B58;
     font-weight: 400;
@@ -1033,6 +1093,10 @@ a:hover svg path[fill="#0E5A4C"] {
 .error,
 .error_inp{
     color: red;
+}
+
+.final{
+    margin-bottom: 10px;
 }
 
 .form-label{
@@ -1778,6 +1842,12 @@ footer{
 
     .feedback-questions{
         max-width: 100%;
+    }
+
+    .form-phone{
+        max-width: 170px;
+        top: 67px;
+        right: -78px;
     }
 }
 

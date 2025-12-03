@@ -62,7 +62,19 @@
                         <div class="error"></div>
                         <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения" value="<?php echo $card_data['img']; ?>">
                         <div class="error"></div>
-                        <input id="gender" name="bd_gender" class="admin_input" type="text" placeholder="Пол" value="<?php echo $card_data['gender']; ?>">
+                        <fieldset class="fieldset_radio">
+                            <legend class="gender-h">Пол</legend>
+                            <div class="radio-gender">
+                                <div>
+                                    <input id="gender1" class="radio-input" name="bd_gender" value="female" type="radio" checked>
+                                    <label for="gender1">Женский</label>
+                                </div>
+                                <div>
+                                    <input id="gender2" class="radio-input" name="bd_gender" value="male" type="radio">
+                                    <label for="gender2">Мужской</label>
+                                </div>
+                            </div>
+                        </fieldset>
                         <div class="error"></div>
                         <input id="colors" name="bd_colors" class="admin_input" type="text" placeholder="Цвета"  value="<?php echo $card_data['colors']; ?>">
                         <div class="error"></div>

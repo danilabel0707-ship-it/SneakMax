@@ -326,8 +326,8 @@ function InputRange() {
     let minVal = parseInt(minRange.value);
     let maxVal = parseInt(maxRange.value);
     
-    if (minVal >= maxVal) {
-        minVal = maxVal - 1000;
+    if (minVal >= maxVal && minVal != 0) {
+        minVal = maxVal - 1;
         minRange.value = minVal;
     }
     
@@ -338,9 +338,28 @@ function InputRange() {
 function InputText() {
     let minVal = parseInt(minPrice.value);
     let maxVal = parseInt(maxPrice.value);
+
+    if (minVal < 0){
+        minVal = 0;
+        minPrice.value = minVal;
+    }
+    if (minVal > 100000){
+        minVal = 100000;
+        minPrice.value = minVal;
+    }
+
+    if (maxVal < 0){
+        maxVal = 0;
+        maxPrice.value = maxVal;
+    }
+
+    if (maxVal > 100000){
+        maxVal = 100000;
+        maxPrice.value = maxVal;
+    }
     
-    if (minVal >= maxVal) {
-        minVal = maxVal - 1000;
+    if (minVal >= maxVal && minVal != 0) {
+        minVal = maxVal - 1;
         minPrice.value = formatPrice(minVal);
     }
     
@@ -362,3 +381,10 @@ maxPrice.addEventListener('blur', function() {
 });
 
 InputRange();
+
+const SIZE_BOXES = document.querySelectorAll('.size-place-box');
+SIZE_BOXES.forEach(box => {
+    box.addEventListener('click', function() {
+        this.classList.toggle('size-place-box-active');
+    });
+});
