@@ -203,13 +203,13 @@
                 <div class="catalog">
                     <div class="matching">
                         <h3 class="match-h">Подбор по параметрам</h3>
-                        <form action="">
+                        <form id="submit-matching" action="script/matching.php" method="POST">
                             <div class="price">
                                 <div class="price-filter">
                                     <span class="price-filter-text">Цена, руб</span>
                                     <div class="price-inputs">
-                                        <input type="text" class="price-input" id="min-price" value="0">
-                                        <input type="text" class="price-input" id="max-price" value="100000">
+                                        <input type="text" name="min_price" class="price-input" id="min-price" value="0">
+                                        <input type="text" name="max_price" class="price-input" id="max-price" value="100000">
                                     </div>
                                     <div class="price-scroll">
                                         <div class="slider-track"></div>
@@ -233,19 +233,20 @@
                                 <div class="size-table">
                                     <span>Размер</span>
                                     <div class="size-place">
-                                        <div class="size-place-box"><span>35</span></div>
-                                        <div class="size-place-box"><span>36</span></div>
-                                        <div class="size-place-box"><span>37</span></div>
-                                        <div class="size-place-box"><span>38</span></div>
-                                        <div class="size-place-box"><span>39</span></div>
-                                        <div class="size-place-box"><span>40</span></div>
-                                        <div class="size-place-box"><span>41</span></div>
-                                        <div class="size-place-box"><span>42</span></div>
-                                        <div class="size-place-box"><span>43</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="35" class="size-place-box"><span>35</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="36" class="size-place-box"><span>36</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="37" class="size-place-box"><span>37</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="38" class="size-place-box"><span>38</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="39" class="size-place-box"><span>39</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="40" class="size-place-box"><span>40</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="41" class="size-place-box"><span>41</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="42" class="size-place-box"><span>42</span></div>
+                                        <div role="checkbox" aria-checked="false" data-value="43" class="size-place-box"><span>43</span></div>
                                     </div>
                                 </div>
+                                <input type="hidden" name="selected_sizes" id="selected-sizes-input" value="">
                                 <button class="use-button">Применить</button>
-                                <button class="reset-button" type="reset">Сбросить</button>
+                                <button id="reset-checkboxes" class="reset-button" type="reset">Сбросить</button>
                             </div>
                         </form>
                     </div>
@@ -612,7 +613,7 @@
                         площадками, воспитателями и всякими другими людьми</span>
                     <hr class="question-hr">
                     <button id="open2" class="q-closed">
-                        <h4 class="question-h4">Вопрос 1</h4>
+                        <h4 class="question-h4">Вопрос 2</h4>
                         <div id="open-close2" class="open-img"></div>
                     </button>
                     <span id="answer2" class="hide">А это ответ 2: в комплексе функционируют 6 детских садов с
@@ -710,11 +711,21 @@
                         </a>
                         </div>
                         <div class="socialmedia-place">
-                            <img class="grid-img" src="img/sm/img1.jpg" alt="">
-                            <img class="third" src="img/sm/img3.jpg" alt="">
-                            <img class="grid-img" src="img/sm/img2.jpg" alt="">
-                            <img class="grid-img" src="img/sm/img4.jpg" alt="">
-                            <img class="grid-img" src="img/sm/img5.jpg" alt="">
+                            <a href="https://www.instagram.com/">
+                                <img class="grid-img" src="img/sm/img1.jpg" alt="inst-img">
+                            </a>
+                            <a class="third" href="https://www.instagram.com/">
+                                <img src="img/sm/img3.jpg" alt="inst-img">
+                            </a>
+                            <a href="https://www.instagram.com/">
+                                <img class="grid-img" src="img/sm/img2.jpg" alt="inst-img">
+                            </a>
+                            <a href="https://www.instagram.com/">
+                                <img class="grid-img" src="img/sm/img4.jpg" alt="inst-img">
+                            </a>
+                            <a href="https://www.instagram.com/">
+                                <img class="grid-img" src="img/sm/img5.jpg" alt="inst-img">
+                            </a>
                         </div>
                     </div>
                 </div>

@@ -1003,6 +1003,11 @@ header {
     padding-bottom: 5px;
 }
 
+.phonenumber:hover{
+    color: #2f3238;
+    transition-duration: 1s;
+}
+
 .socialmedia{
     display: flex;
     margin-top: 50px;

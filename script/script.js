@@ -386,5 +386,29 @@ const SIZE_BOXES = document.querySelectorAll('.size-place-box');
 SIZE_BOXES.forEach(box => {
     box.addEventListener('click', function() {
         this.classList.toggle('size-place-box-active');
+        switch(this.getAttribute('aria-checked')){
+            case "false":
+                this.setAttribute('aria-checked', 'true');
+                break;
+             case "true":
+                this.setAttribute('aria-checked', 'false');
+                break;
+        }
     });
+});
+
+document.getElementById('reset-checkboxes').addEventListener('click', function() {
+    document.querySelectorAll('[role="checkbox"]').forEach(checkbox => {
+        checkbox.setAttribute('aria-checked', "false");
+        checkbox.classList.remove('size-place-box-active');
+    });
+});
+
+document.getElementById('submit-matching').addEventListener('submit', function(e) {
+    const selectedValues = [];
+    document.querySelectorAll('.size-place-box[aria-checked="true"]').forEach(box => {
+        selectedValues.push(box.getAttribute('data-value'));
+    });
+    
+    document.getElementById('selected-sizes-input').value = selectedValues.join('|');
 });
