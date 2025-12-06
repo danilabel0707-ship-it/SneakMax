@@ -167,7 +167,7 @@ header {
     background-color: #484283;
     padding: 70px;
     position: relative;
-    z-index: -2;
+    z-index: 0;
 }
 
 .background-sneakmax{
@@ -505,6 +505,7 @@ header {
     display: flex;
     justify-content: center;
     flex-basis: 100%;
+    align-items: end;
 }
 
 .show-button {
@@ -573,15 +574,17 @@ header {
     font-weight: 700;
     font-size: 20px;
     color: #FFFFFF;
+    display: flex;
+    align-items: center;
 }
 
 .about-logo::before{
     content: '';
     display: inline-block;
     height: 3px;
-    width: 30px;
+    width: 15px;
     background-color: #FFFFFF;
-    margin-right: 20px;
+    margin-right: 5px;
 }
 
 .about-img{
@@ -629,6 +632,10 @@ header {
     font-size: 24px;
 }
 
+.label1{
+    cursor: pointer;
+}
+
 .label2{
     display: inline-block;
 }
@@ -651,7 +658,7 @@ header {
 .survey-button:hover{
     background-color: #444B58;
     color: #FFFFFF;
-    transition-duration: 0.4s;
+    transition-duration: 0.8s;
 }
 
 .survey-hr{
@@ -1741,7 +1748,15 @@ footer{
     display: none;
 }
 
-@media screen and (max-width:1200px){
+.tel-logo{
+    display: none;
+    font-weight: 700;
+    font-size: 30px;
+    color: #FFFFFF;
+    letter-spacing: 5px;
+}
+
+@media screen and (max-width:1250px){
     .container{
         max-width: 1000px;
     }
@@ -1853,6 +1868,10 @@ footer{
         max-width: 170px;
         top: 67px;
         right: -78px;
+    }
+
+    .background-sneakmax span {
+        font-size: 147px;
     }
 }
 
@@ -1974,8 +1993,17 @@ footer{
     height: 60px;
     width: 60px;
     }
+
+    .tooltip{
+        max-width: 200px;
+        top: -163px;
+    }
+
+    .background-sneakmax span {
+        font-size: 87px;
+    }
 }
-@media screen and (max-width:450px) {
+@media screen and (max-width:470px) {
     .catalog{
         display: flex;
         flex-direction: column;
@@ -2022,15 +2050,43 @@ footer{
         text-align: center;
         display: block;
     }
+
+    .about-p{
+        font-size: 15px;
+    }
+
+    .form{
+        margin: 0px;
+    }
+
+    #about{
+        margin-bottom: 0px;
+    }
+
+    .feedback-s{
+        margin-bottom: 20px;
+    }
+
+    .tel-logo{
+        display: block;
+    }
+
+    .background-sneakmax span {
+        font-size: 75px;
+    }
 }
-@media screen and (max-width:405px) {
+@media screen and (max-width:410px) {
+    .container{
+        max-width: 350px;
+    }
+    
     .main-h{
         font-size: 26px;
     }
 
     .buy-button{
         text-align: center;
-        padding: 10px;
+        padding: 27px;
     }
 
     .survey-text{
@@ -2062,6 +2118,24 @@ footer{
     padding: 20px;
     height: 90px;
     width: 90px;
+    }
+
+    .tooltip{
+        left: 132px;
+    }
+
+    .background-sneakmax span {
+        font-size: 60px;
+    }
+}
+
+@media screen and (max-width:338px) {
+    .tooltip {
+        left: 85px;
+    }
+
+    .background-sneakmax span {
+        overflow: hidden;
     }
 }
 
