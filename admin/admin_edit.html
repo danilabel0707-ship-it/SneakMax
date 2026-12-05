@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit</title>
-    <link rel="stylesheet" href="style/admin_style.css">
+    <link rel="stylesheet" href="style/admin_style.css?v=bem2">
 </head>
 <body>
-    <header class="admin_nav">
+    <header class="admin-bar">
         <div class="container">
-            <h1 class="nav_h">Админ</h1>
+            <h1 class="admin-bar__title">Админ</h1>
         </div>
     </header>
     <section>
@@ -41,60 +41,60 @@
             }
         ?>
         <div class="container">
-            <div class="admin_menu">
-                <div class="admin_form_space">
-                    <h1 class="form_h">Изменить карточку</h1>
-                    <form class="admin_form" action="admin_edit.php" method="POST">
+            <div class="admin-layout">
+                <div class="admin-form-panel">
+                    <h1 class="admin-form__title">Изменить карточку</h1>
+                    <form class="admin-form" action="admin_edit.php" method="POST">
                         <input type="hidden" name="bd_id" value="<?php echo $card_data['id']; ?>">
-                        <input id="type" name="bd_type" class="admin_input" type="text" placeholder="Тип" value="<?php echo $card_data['type']; ?>">
-                        <div class="error"></div>
-                        <input id="brand" name="bd_brand" class="admin_input" type="text" placeholder="Бренд" value="<?php echo $card_data['brand']; ?>">
-                        <div class="error"></div>
-                        <input id="name" name="bd_name" class="admin_input" type="text" placeholder="Модель"  value="<?php echo $card_data['name']; ?>">
-                        <div class="error"></div>
-                        <input id="price" name="bd_price" class="admin_input" type="text" placeholder="Цена" value="<?php echo $card_data['price']; ?>">
-                        <div class="error"></div>
-                        <input id="size" name="bd_size" class="admin_input" type="text" placeholder="Размер" value="<?php echo $card_data['size']; ?>">
-                        <div class="error"></div>
-                        <input id="description" name="bd_description" class="admin_input" type="text" placeholder="Описание"  value="<?php echo $card_data['description']; ?>">
-                        <div class="error"></div>
-                        <input id="article" name="bd_article" class="admin_input" type="text" placeholder="Артикул"  value="<?php echo $card_data['article']; ?>">
-                        <div class="error"></div>
-                        <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения" value="<?php echo $card_data['img']; ?>">
-                        <div class="error"></div>
-                        <fieldset class="fieldset_radio">
-                            <legend class="gender-h">Пол</legend>
-                            <div class="radio-gender">
+                        <input id="type" name="bd_type" class="admin-form__input" type="text" placeholder="Тип" value="<?php echo $card_data['type']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="brand" name="bd_brand" class="admin-form__input" type="text" placeholder="Бренд" value="<?php echo $card_data['brand']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="name" name="bd_name" class="admin-form__input" type="text" placeholder="Модель"  value="<?php echo $card_data['name']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="price" name="bd_price" class="admin-form__input" type="text" placeholder="Цена" value="<?php echo $card_data['price']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="size" name="bd_size" class="admin-form__input" type="text" placeholder="Размер" value="<?php echo $card_data['size']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="description" name="bd_description" class="admin-form__input" type="text" placeholder="Описание"  value="<?php echo $card_data['description']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="article" name="bd_article" class="admin-form__input" type="text" placeholder="Артикул"  value="<?php echo $card_data['article']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="img" name="bd_img" class="admin-form__input" type="text" placeholder="Путь до изображения" value="<?php echo $card_data['img']; ?>">
+                        <div class="admin-form__error"></div>
+                        <fieldset class="admin-form__fieldset">
+                            <legend class="admin-form__gender-title">Пол</legend>
+                            <div class="admin-form__gender-options">
                                 <div>
-                                    <input id="gender1" class="radio-input" name="bd_gender" value="female" type="radio" checked>
+                                    <input id="gender1" class="admin-form__radio" name="bd_gender" value="female" type="radio" checked>
                                     <label for="gender1">Женский</label>
                                 </div>
                                 <div>
-                                    <input id="gender2" class="radio-input" name="bd_gender" value="male" type="radio">
+                                    <input id="gender2" class="admin-form__radio" name="bd_gender" value="male" type="radio">
                                     <label for="gender2">Мужской</label>
                                 </div>
                             </div>
                         </fieldset>
-                        <div class="error"></div>
-                        <input id="colors" name="bd_colors" class="admin_input" type="text" placeholder="Цвета"  value="<?php echo $card_data['colors']; ?>">
-                        <div class="error"></div>
-                        <input id="compound" name="bd_compound" class="admin_input" type="text" placeholder="Состав" value="<?php echo $card_data['compound']; ?>">
-                        <div class="error"></div>
-                        <input id="country" name="bd_country" class="admin_input" type="text" placeholder="Страна" value="<?php echo $card_data['country']; ?>">
-                        <div class="error"></div>
-                        <button class="form_sumbit" type="submit">Изменить</button>
+                        <div class="admin-form__error"></div>
+                        <input id="colors" name="bd_colors" class="admin-form__input" type="text" placeholder="Цвета"  value="<?php echo $card_data['colors']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="compound" name="bd_compound" class="admin-form__input" type="text" placeholder="Состав" value="<?php echo $card_data['compound']; ?>">
+                        <div class="admin-form__error"></div>
+                        <input id="country" name="bd_country" class="admin-form__input" type="text" placeholder="Страна" value="<?php echo $card_data['country']; ?>">
+                        <div class="admin-form__error"></div>
+                        <button class="admin-form__submit" type="submit">Изменить</button>
                     </form>
                 </div>
             </div>
         </div>
     </section>
-    <footer class="admin_nav">
+    <footer class="admin-bar">
         <div class="container">
-            <div class="footer">
-                <a class="logo_text" href="../main.html" target="_blank">SneakMax</a>
+            <div class="admin-footer">
+                <a class="admin-bar__logo" href="../main.html" target="_blank">SneakMax</a>
             </div>
         </div>
     </footer>
-    <script src="script.js"></script>
+    <script src="script.js?v=bem2"></script>
 </body>
 </html>

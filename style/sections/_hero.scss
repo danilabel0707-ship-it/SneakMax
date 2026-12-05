@@ -1,0 +1,72 @@
+// Hero — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#main-info {
+    background-color: $color-brand;
+    padding: 70px;
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.hero {
+    &__watermark {
+        position: absolute;
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        top: 0;
+        bottom: 23px;
+        right: -67px;
+        left: 34px;
+        max-width: 100%;
+    }
+    &__watermark span {
+        font-weight: 700;
+        font-size: 200px;
+        color: #FFFFFF1F;
+        padding-top: 140px;
+        user-select: none;
+    }
+    &__content {
+        width: 60%;
+        position: relative;
+        z-index: 2;
+    }
+    &__title {
+        margin-top: 96px;
+        font-size: 36px;
+        color: $color-white;
+        line-height: 140%;
+        font-weight: 400;
+        max-width: 74%;
+        margin-bottom: 20px;
+    }
+    &__description {
+        margin-bottom: 42px;
+        font-size: 16px;
+        color: $color-white;
+        line-height: 140%;
+        font-weight: 400;
+        max-width: 70%;
+    }
+    &__cta {
+        padding: 19px 51px;
+        background-color: $color-accent;
+        color: $color-white;
+        border: 0px;
+        border-radius: 4px;
+        display: inline-block;
+        margin-bottom: 28px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.7s;
+        }
+        &:active {
+            background-color: #8C2828;
+            transition-duration: 0.4s;
+        }
+    }
+}
+

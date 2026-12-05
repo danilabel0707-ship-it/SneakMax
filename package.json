@@ -1,0 +1,9 @@
+{
+  "name": "sneakmax-bem-scss",
+  "private": true,
+  "scripts": {
+    "build:css": "sass --no-source-map style/style.scss style/style.css && sass --no-source-map admin/style/admin_style.scss admin/style/admin_style.css",
+    "watch:css": "sass --watch style/style.scss:style/style.css admin/style/admin_style.scss:admin/style/admin_style.css"
+  },
+  "devDependencies": {"sass": "^1.93.0"}
+}

@@ -1,0 +1,35 @@
+// Footer — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+footer {
+    background-color: $color-ink;
+    padding: 20px 0px;
+}
+
+.site-footer {
+    &__logo {
+        margin-right: 355px;
+    }
+    &__link {
+        color: $color-white;
+        font-size: 13px;
+        &:hover {
+            color: #c2b6b6;
+            transition-duration: 0.4s;
+        }
+    }
+    
+    &__hide {
+        display: none;
+    }
+}
+
+.site-header {
+    &__cart-icon::after {
+    }
+    &__cart {
+        display: flex;
+        align-items: center;
+    }
+}
+

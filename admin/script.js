@@ -1,6 +1,6 @@
-document.querySelector('.admin_form').addEventListener('submit', function(event) {
-    const INPUTS = document.querySelectorAll('.admin_input');
-    const ERRORS = document.querySelectorAll('.error');
+document.querySelector('.admin-form').addEventListener('submit', function(event) {
+    const INPUTS = document.querySelectorAll('.admin-form__input');
+    const ERRORS = document.querySelectorAll('.admin-form__error');
     let hasErrors = false;
 
     ERRORS.forEach(error => error.textContent = '');

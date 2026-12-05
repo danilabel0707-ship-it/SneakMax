@@ -1,0 +1,64 @@
+// About — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#about {
+    background-color: $color-brand;
+    position: relative;
+}
+
+.team {
+    &__decoration-first {
+        position: absolute;
+        top: 0;
+        left: -198px;
+    }
+}
+
+.about {
+    &__content {
+        width: 38%;
+    }
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &__title {
+        font-size: 30px;
+        font-weight: 700;
+        color: $color-white;
+    }
+    &__description {
+        margin-top: 20px;
+        font-weight: 400;
+        color: $color-white;
+        font-size: 16px;
+        line-height: 140%;
+    }
+    &__brand {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 10px;
+    }
+    &__brand-name {
+        font-weight: 700;
+        font-size: 20px;
+        color: $color-white;
+        display: flex;
+        align-items: center;
+        &::before {
+            content: "";
+            display: inline-block;
+            height: 3px;
+            width: 15px;
+            background-color: $color-white;
+            margin-right: 5px;
+        }
+    }
+    &__image {
+        object-fit: cover;
+        clip-path: polygon(25% 0, 100% 0, 75% 100%, 0 100%);
+    }
+}
+

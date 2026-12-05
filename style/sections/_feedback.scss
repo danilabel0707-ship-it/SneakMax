@@ -1,0 +1,108 @@
+// Feedback — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+.feedback {
+    &__gallery-link--third {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+}
+
+#feedback {
+    padding: 69px 0px;
+    padding-bottom: 82px;
+}
+
+.feedback {
+    display: flex;
+    // justify-content: space-between;
+    gap: 60px;
+    &__contact {
+        max-width: 381px;
+        background-color: $color-brand;
+        padding: 40px 10px;
+    }
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0px 30px;
+}
+
+.feedback {
+    &__title {
+        color: $color-white;
+        font-weight: 700;
+        font-size: 30px;
+        // margin-bottom: 9px;
+    }
+    &__subtitle {
+        font-size: 16px;
+        font-weight: 400;
+        color: $color-white;
+        width: 70%;
+    }
+    &__instagram-title {
+        display: inline-block;
+        margin-bottom: 9px;
+    }
+    &__instagram {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    &__gallery {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: repeat(2, 160px);
+        gap: 15px;
+    }
+    &__gallery-image {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+    }
+}
+
+#error1, #error3, #error4 {
+    margin-bottom: 5px;
+}
+
+.form-error,
+.checkout-dialog__error {
+    color: red;
+}
+
+.survey {
+    &__completion {
+        margin-bottom: 10px;
+    }
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 0px 10px;
+
+    &__input {
+        margin-bottom: 5px;
+        padding:16px;
+    }
+    &__submit {
+        background-color: $color-accent;
+        color: $color-white;
+        padding: 18px;
+        font-weight: 400;
+        font-size: 16px;
+        border: none;
+        border-radius: 4px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.5s;
+        }
+    }
+}
+

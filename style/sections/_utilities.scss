@@ -1,0 +1,70 @@
+// Utilities — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+.catalog-filter {
+    &__checkbox {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 24px;
+        height: 24px;
+        border-radius: 4px;
+        border: 1px solid #DBBBA9;
+        margin-right: 5px;
+        transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+        cursor: pointer;
+        &:checked {
+            background-image: url("../img/square.png");
+            background-size: 36%;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    }
+    &__checkbox-option {
+        display: flex;
+        align-items: center;
+        margin: 5px 0;
+    }
+}
+
+.mobile-menu {
+    display: none;
+    &__top {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+    }
+    &__toggle-icon {
+        cursor: pointer;
+    }
+    &__list--expanded {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+#errorNext {
+    color: red;
+}
+
+.product-modal {
+    &__gallery {
+        display: flex;
+        flex-direction: column;
+        width: 42%;
+        margin-right: 3%;
+    }
+    &__mobile-header {
+        display: none;
+    }
+}
+
+.contacts-section {
+    &__logo {
+        display: none;
+        font-weight: 700;
+        font-size: 30px;
+        color: $color-white;
+        letter-spacing: 5px;
+    }
+}
+

@@ -1,0 +1,136 @@
+// Cart Dialog — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+.dialog-overlay {
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.29);
+    z-index: 12;
+}
+
+.cart-dialog {
+    max-width: 480px;
+    width: 100%;
+    background: $color-white;
+    position: relative;
+    &__products-inner {
+        display: flex;
+        flex-direction: column;
+    }
+    &__product {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        &:hover {
+            background-color: #CCD9F233;
+            transition-duration: 0.3s;
+        }
+    }
+    &__product-info {
+        margin-left: 15px;
+    }
+}
+
+.product-modal__name,
+.product-modal__mobile-name {
+    font-size: 24px;
+    line-height: 140%;
+    color: $color-ink;
+    margin: 30px 0px;
+    max-width: 90%;
+}
+
+.cart-dialog__product-price,
+.cart-dialog__total {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4D4D4D;
+}
+
+.cart-dialog {
+    &__product-image {
+        max-width: 100px;
+    }
+    &__product-details {
+        display: flex;
+        align-items: center;
+    }
+    &__remove-icon {
+        cursor: pointer;
+    }
+    &__products-list {
+        position: relative;
+    }
+    &__products {
+        overflow: auto;
+        height: 380px;
+    }
+    &__summary {
+        position: absolute;
+        bottom: -96px;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        background-color: $color-white;
+        padding: 20px;
+    }
+    &__checkout {
+        width: 60%;
+        padding: 15px 0px;
+        background-color: $color-accent;
+        color: $color-white;
+        border: 0px;
+        border-radius: 4px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.7s;
+        }
+        &:active {
+            background-color: #8C2828;
+            transition-duration: 0.4s;
+        }
+    }
+    &__total-label {
+        color: $color-ink;
+        line-height: 140%;
+        font-size: 14px;
+        font-weight: 400;
+        margin-bottom: 7px;
+    }
+}
+
+.site-header {
+    &__cart-icon {
+        margin-left: 10px;
+        cursor: pointer;
+    }
+}
+
+.cart-dialog {
+    &__close-area {
+        display: flex;
+        justify-content: flex-end;
+        padding: 20px;
+    }
+    &__product-name {
+        color: #4D4D4D;
+        font-weight: 400;
+        line-height: 20px;
+        font-size: 14px;
+        margin-bottom: 30px;
+        max-width: 90%;
+    }
+}
+
+.display {
+    &--flex {
+        display: flex;
+    }
+}
+

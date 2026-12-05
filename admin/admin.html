@@ -4,57 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin</title>
-    <link rel="stylesheet" href="style/admin_style.css">
+    <link rel="stylesheet" href="style/admin_style.css?v=bem2">
 </head>
 <body>
-    <header class="admin_nav">
+    <header class="admin-bar">
         <div class="container">
-            <h1 class="nav_h">Админ</h1>
+            <h1 class="admin-bar__title">Админ</h1>
         </div>
     </header>
     <section>
         <div class="container">
-            <div class="admin_menu">
-                <div class="admin_form_space">
-                    <h1 class="form_h">Добавление новой карточки</h1>
-                    <form class="admin_form" action="admin.php" method="POST">
-                        <input id="type" name="bd_type" class="admin_input" type="text" placeholder="Тип">
-                        <div class="error"></div>
-                        <input id="brand" name="bd_brand" class="admin_input" type="text" placeholder="Бренд">
-                        <div class="error"></div>
-                        <input id="name" name="bd_name" class="admin_input" type="text" placeholder="Модель">
-                        <div class="error"></div>
-                        <input id="price" name="bd_price" class="admin_input" type="text" placeholder="Цена">
-                        <div class="error"></div>
-                        <input id="size" name="bd_size" class="admin_input" type="text" placeholder="Размер">
-                        <div class="error"></div>
-                        <input id="description" name="bd_description" class="admin_input" type="text" placeholder="Описание">
-                        <div class="error"></div>
-                        <input id="article" name="bd_article" class="admin_input" type="text" placeholder="Артикул">
-                        <div class="error"></div>
-                        <input id="img" name="bd_img" class="admin_input" type="text" placeholder="Путь до изображения">
-                        <div class="error"></div>
-                        <fieldset class="fieldset_radio">
-                            <legend class="gender-h">Пол</legend>
-                            <div class="radio-gender">
+            <div class="admin-layout">
+                <div class="admin-form-panel">
+                    <h1 class="admin-form__title">Добавление новой карточки</h1>
+                    <form class="admin-form" action="admin.php" method="POST">
+                        <input id="type" name="bd_type" class="admin-form__input" type="text" placeholder="Тип">
+                        <div class="admin-form__error"></div>
+                        <input id="brand" name="bd_brand" class="admin-form__input" type="text" placeholder="Бренд">
+                        <div class="admin-form__error"></div>
+                        <input id="name" name="bd_name" class="admin-form__input" type="text" placeholder="Модель">
+                        <div class="admin-form__error"></div>
+                        <input id="price" name="bd_price" class="admin-form__input" type="text" placeholder="Цена">
+                        <div class="admin-form__error"></div>
+                        <input id="size" name="bd_size" class="admin-form__input" type="text" placeholder="Размер">
+                        <div class="admin-form__error"></div>
+                        <input id="description" name="bd_description" class="admin-form__input" type="text" placeholder="Описание">
+                        <div class="admin-form__error"></div>
+                        <input id="article" name="bd_article" class="admin-form__input" type="text" placeholder="Артикул">
+                        <div class="admin-form__error"></div>
+                        <input id="img" name="bd_img" class="admin-form__input" type="text" placeholder="Путь до изображения">
+                        <div class="admin-form__error"></div>
+                        <fieldset class="admin-form__fieldset">
+                            <legend class="admin-form__gender-title">Пол</legend>
+                            <div class="admin-form__gender-options">
                                 <div>
-                                    <input id="gender1" class="radio-input" name="bd_gender" value="female" type="radio" checked>
+                                    <input id="gender1" class="admin-form__radio" name="bd_gender" value="female" type="radio" checked>
                                     <label for="gender1">Женский</label>
                                 </div>
                                 <div>
-                                    <input id="gender2" class="radio-input" name="bd_gender" value="male" type="radio">
+                                    <input id="gender2" class="admin-form__radio" name="bd_gender" value="male" type="radio">
                                     <label for="gender2">Мужской</label>
                                 </div>
                             </div>
                         </fieldset>
-                        <div class="error"></div>
-                        <input id="colors" name="bd_colors" class="admin_input" type="text" placeholder="Цвета">
-                        <div class="error"></div>
-                        <input id="compound" name="bd_compound" class="admin_input" type="text" placeholder="Состав">
-                        <div class="error"></div>
-                        <input id="country" name="bd_country" class="admin_input" type="text" placeholder="Страна">
-                        <div class="error"></div>
-                        <button class="form_sumbit" type="submit">Создать</button>
+                        <div class="admin-form__error"></div>
+                        <input id="colors" name="bd_colors" class="admin-form__input" type="text" placeholder="Цвета">
+                        <div class="admin-form__error"></div>
+                        <input id="compound" name="bd_compound" class="admin-form__input" type="text" placeholder="Состав">
+                        <div class="admin-form__error"></div>
+                        <input id="country" name="bd_country" class="admin-form__input" type="text" placeholder="Страна">
+                        <div class="admin-form__error"></div>
+                        <button class="admin-form__submit" type="submit">Создать</button>
                     </form>
                 </div>
             </div>
@@ -83,19 +83,19 @@
         }
         ?>
         <div class="container">
-            <h2 class="all-cards-h">Все карточки</h2>
-            <div class="cards">
+            <h2 class="admin-list-title">Все карточки</h2>
+            <div class="admin-card-list">
                 <?php foreach($db_data as $card_item): ?>
-                <div class="card">
-                    <div class="delete-edit">
+                <div class="admin-card">
+                    <div class="admin-card__actions">
                         <a href="admin_edit.html?id=<?php echo $card_item['id']; ?>" target="_blank">
-                            <img class="edit" src="img/edit.png" alt="edit">
+                            <img class="admin-card__edit-icon" src="img/edit.png" alt="edit">
                         </a>
-                        <div class="delete_zone">
-                            <a class="delete_img" target="_blank" href="admin_delete.php?id=<?php echo $card_item['id']; ?>">
+                        <div class="admin-card__delete-area">
+                            <a class="admin-card__delete-icon" target="_blank" href="admin_delete.php?id=<?php echo $card_item['id']; ?>">
                                 <img src="../img/close.svg" alt="delete">
                             </a>
-                            <div class="delete_tooltip">
+                            <div class="admin-card__delete-tooltip">
                                 <span>Удаление карточки</span>
                             </div>
                         </div>
@@ -115,13 +115,13 @@
         </div>
 
     </section>
-    <footer class="admin_nav">
+    <footer class="admin-bar">
         <div class="container">
-            <div class="footer">
-                <a class="logo_text" href="../main.html" target="_blank">SneakMax</a>
+            <div class="admin-footer">
+                <a class="admin-bar__logo" href="../main.php" target="_blank">SneakMax</a>
             </div>
         </div>
     </footer>
-    <script src="script.js"></script>
+    <script src="script.js?v=bem2"></script>
 </body>
 </html>

@@ -1,0 +1,127 @@
+// Contacts — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#contacts {
+    background-color: #F3F6F6;
+    padding: 61px 0px;
+}
+
+.contacts-section {
+    display: flex;
+    justify-content: space-between;
+    &__details {
+        display: flex;
+        flex-direction: column;
+
+        & > span {
+            margin-bottom: 45px
+        }
+    }
+    &__details2 {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 47px;
+    }
+    &__title {
+        color: $color-ink;
+        font-weight: 700;
+        font-size: 30px;
+        margin-bottom: 44px;
+    }
+    &__office {
+        display: flex;
+        position: relative;
+    }
+
+    &__category {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 8%;
+        color: $color-muted;
+        margin-bottom: 39px;
+    }
+
+    &__category2 {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 8%;
+        color: $color-muted;
+        margin-bottom: 20px;
+    }
+    &__tooltip {
+        visibility: hidden;
+        color: $color-ink;
+        font-size: 14px;
+        line-height: 140%;
+        position: absolute;
+        top: -111px;
+        left: 143px;
+        width: 100%;
+        background-color: $color-white;
+        border-radius: 4px;
+        padding: 10px;
+        opacity: 0;
+        &::before {
+            content: "";
+            position: absolute;
+            border: 6px solid #FFFFFF;
+            border-radius: 50%;
+            top: 95px;
+            left: 7px;
+        }
+    }
+    &__office-button:hover + .contacts-section__tooltip {
+        visibility: visible;
+        opacity: 1;
+        transition-duration: 0.5s;
+    }
+    &__office-button {
+        font-size: 12px;
+        font-weight: 700;
+        margin-left: 8px;
+        border: none;
+        background-color: $color-white;
+        border-radius: 50%;
+        height: 100%;
+        max-width: 20px;
+        width: 100%;
+        padding: 2px;
+        cursor: pointer;
+        box-shadow: 0.3em 0.3em 1em rgba(0, 0, 0, 0.3);;
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+    &__phone {
+        color: $color-ink;
+        font-weight: 400;
+        font-size: 30px;
+        line-height: 140%;
+        padding-bottom: 5px;
+        &:hover {
+            color: #2f3238;
+            transition-duration: 1s;
+        }
+    }
+    &__social-links {
+        display: flex;
+        // margin-top: 50px;
+        & > a {
+            margin-right: 20px;
+        }
+    }
+
+    &__map iframe{
+        width: 679px;
+        height: 492px;
+    }
+}
+
+a:hover svg path[fill="#0E5A4C"] {
+    fill: #0b4439;
+}
+
+
+

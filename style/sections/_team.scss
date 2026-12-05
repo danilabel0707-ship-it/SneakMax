@@ -1,0 +1,47 @@
+// Team — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#team {
+    background-color: $color-brand;
+    position: relative;
+    padding: 50px 0px;
+    padding-bottom: 54px;
+    overflow: hidden;
+}
+
+.team {
+    &__decoration-second {
+        position: absolute;
+        top: 0;
+        right: -199px;
+        z-index: 0;
+    }
+    &__title {
+        font-weight: 700;
+        font-size: 30px;
+        color: $color-white;
+        margin-bottom: 36px;
+    }
+}
+
+.team {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+    row-gap: 40px;
+
+    &__member-name {
+        font-weight: 700;
+        font-size: 24px;
+        color: $color-white;
+        padding: 11px 0px;
+    }
+    &__member-position {
+        font-weight: 400;
+        font-size: 16px;
+        color: $color-white;
+    }
+}
+

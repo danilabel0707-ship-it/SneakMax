@@ -1,0 +1,11 @@
+// Responsive grouping keeps the original breakpoints and media-query order.
+@mixin at-max($width) {
+    @media screen and (max-width: $width) {
+        @content;
+    }
+}
+
+// Reusable BEM state helper, available to future components.
+@mixin visible-on-hover {
+    &:hover { opacity: 1; }
+}

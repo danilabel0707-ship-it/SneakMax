@@ -1,0 +1,289 @@
+// Catalog — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#catalog {
+    padding: 52px 0px;
+}
+
+.catalog {
+    &__title {
+        color: $color-ink;
+        font-size: 30px;
+        font-weight: 700;
+    }
+    &__heading {
+        margin-bottom: 35px;
+    }
+}
+
+.catalog {
+    display: flex;
+    justify-content: space-between;
+}
+
+.catalog-filter {
+    background-color: $color-cream;
+    padding: 20px;
+    max-width: 280px;
+    height: 40%;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    &__apply {
+        background-color: $color-ink;
+        padding: 16px 48px;
+        color: $color-white;
+        width: 100%;
+        margin-bottom: 20px;
+        border-radius: 4px;
+        border: none;
+        transition-duration: 0.8s;
+        &:hover {
+            background-color: #31343C;
+        }
+    }
+    &__reset {
+        background-color: $color-cream;
+        border:  none;
+        width: 100%;
+        color: $color-ink;
+        transition-duration: 0.5s;
+        &:hover {
+            color: $color-accent-hover;
+        }
+    }
+    &__field {
+        // margin: 10px 0px;
+    }
+}
+
+.size-picker {
+    // margin: 5px 0px;
+}
+
+.catalog-filter {
+    &__field {
+        margin-bottom: 12px;
+    }
+    &__subtitle {
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 75%;
+        margin-bottom: 24px;
+    }
+    &__price {
+        margin-top: 15px;
+    }
+    &__range-control {
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: 63px;
+    }
+    &__range-track {
+        position: absolute;
+        height: 4px;
+        width: 100%;
+        background: #e0e0e0;
+        border-radius: 2px;
+        pointer-events: none;
+        top: 36px;
+        &::before {
+            content: "";
+            position: absolute;
+            height: 100%;
+            background: $color-ink;
+            border-radius: 2px;
+            left: 0%;
+            right: 0%;
+        }
+    }
+    &__genders {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+    }
+    &__range-label {
+        margin-bottom: 20px;
+        display: inline-block;
+    }
+    &__price-range {
+        margin-top: 10px;
+        position: relative;
+    }
+    &__price-inputs {
+        display: flex;
+        position: absolute;
+        top: 32px;
+    }
+    &__price-input {
+        width: 50%;
+        background-color: $color-cream;
+        border: 1px #B2B5BB solid;
+        border-radius: 4px;
+        height: 50px;
+        text-align: center;
+    }
+    &__range-input {
+        position: absolute;
+        width: 100%;
+        height: 4px;
+        background: none;
+        pointer-events: none;
+        -webkit-appearance: none;
+        margin: 0;
+        padding: 0;
+        &::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            background: $color-ink;
+            cursor: pointer;
+            pointer-events: all;
+            position: relative;
+            z-index: 3;
+        }
+        &::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            background: $color-ink;
+            cursor: pointer;
+            pointer-events: all;
+            position: relative;
+            z-index: 3;
+        }
+        &::-webkit-slider-runnable-track {
+            height: 4px;
+            background: transparent;
+        }
+        &::-moz-range-track {
+            height: 4px;
+            background: transparent;
+            border: none;
+        }
+        &::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 3px;
+            height: 20px;
+            background: $color-ink;
+            border: none;
+        }
+        &::-moz-range-thumb {
+            width: 3px;
+            height: 20px;
+            background: $color-ink;
+            cursor: pointer;
+            border: none;
+        }
+    }
+    &__checkbox {
+        color: $color-cream;
+    }
+}
+
+.size-picker {
+    margin-bottom: 26px;
+    &__options {
+        margin-top: 7px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__option {
+        padding: 15px 0px;
+        border: 1px solid #DBBBA9;
+        width: 33%;
+        text-align: center;
+    }
+    &__option--active {
+        background-color: #f5dfd5;
+    }
+    &__option:hover {
+        border: 1px solid #F14F4F;
+        transition-duration: 0.4s;
+    }
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 880px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 20px;
+    &__name {
+        color: $color-ink;
+    }
+    &__price {
+        font-size: 20px;
+        color: $color-ink;
+    }
+    &__image {
+        position: relative;
+    }
+    &__actions {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        opacity: 0;
+    }
+    &__action {
+        border-radius: 50%;
+        background-color: $color-ink;
+        border: none;
+    }
+    &__actions:hover {
+        opacity: 1;
+        transition-duration: 0.7s;
+    }
+    &__action:hover {
+        background-color: #2f3237;
+        transition-duration: 0.5s;
+        border: none;
+    }
+    &__action:active {
+        background-color: #8C2828;
+        transition-duration: 0.4s;
+    }
+    &__action > img {
+        padding: 20px;
+        height: 80px;
+        width: 80px;
+    }
+}
+
+.catalog {
+    &__more {
+        display: flex;
+        justify-content: center;
+        flex-basis: 100%;
+        align-items: end;
+    }
+    &__more-button {
+        margin-top: 20px;
+        padding: 22px 47px;
+        background-color: $color-accent;
+        color: $color-white;
+        border: 0px;
+        border-radius: 4px;
+        margin-bottom: -5px;
+        max-height: 67px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.7s;
+        }
+        &:active {
+            background-color: #8C2828;
+            transition-duration: 0.4s;
+        }
+    }
+}
+

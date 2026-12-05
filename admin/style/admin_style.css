@@ -1,17 +1,14 @@
-/* Указываем box sizing */
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-/* Убираем внутренние отступы */
 ul[class],
 ol[class] {
-    padding: 0;
+  padding: 0;
 }
 
-/* Убираем внешние отступы */
 body,
 h1,
 h2,
@@ -26,266 +23,244 @@ figcaption,
 blockquote,
 dl,
 dd {
-    margin: 0;
+  margin: 0;
 }
 
-/* Выставляем основные настройки по-умолчанию для body */
 body {
-    min-height: 100vh;
-    scroll-behavior: smooth;
-    text-rendering: optimizeSpeed;
-    line-height: 1.5;
-    font-family: "Montserrat", sans-serif;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+  font-family: "Montserrat", sans-serif;
 }
 
-/* Удаляем стандартную стилизацию для всех ul и il, у которых есть атрибут class*/
 ul[class],
 ol[class] {
-    list-style: none;
+  list-style: none;
 }
 
-/* Элементы a, у которых нет класса, сбрасываем до дефолтных стилей */
 a:not([class]) {
-    text-decoration-skip-ink: auto;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
 }
 
-/* Указываем понятную периодичность в потоке данных у article*/
-article>*+* {
-    margin-top: 1em;
+article > * + * {
+  margin-top: 1em;
 }
 
-img{
-    max-width: 100%;
-    display: block;
+img {
+  max-width: 100%;
+  display: block;
 }
 
-/* Наследуем шрифты для инпутов и кнопок */
 input,
 button,
 textarea,
 select {
-    font: inherit;
+  font: inherit;
 }
 
-button{
-    user-select: none;
+button {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 
-html{
-    scroll-behavior: smooth;
+html {
+  scroll-behavior: smooth;
 }
 
-.admin_nav{
-    background-color: #484283;
+.admin-bar {
+  background-color: #484283;
+}
+.admin-bar__title {
+  text-align: center;
+  color: white;
+  padding: 30px 0px;
+  font-weight: 1000;
+  letter-spacing: 10px;
 }
 
-.nav_h{
-    text-align: center;
-    color: white;
-    padding: 30px 0px;
-    font-weight: 1000;
-    letter-spacing: 10px;
+input {
+  margin: 0px;
 }
 
-input{
-    margin: 0px;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.container{
-    max-width: 1200px;
-    margin: 0 auto;
+.admin-form {
+  display: flex;
+  flex-direction: column;
+}
+.admin-form__input {
+  border-radius: 4px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+.admin-form__gender-options {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+.admin-form__radio {
+  -webkit-appearance: none;
+  border-radius: 50%;
+  border: 1px black solid;
+  height: 15px;
+  width: 15px;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.admin-form__radio:checked {
+  background-color: #484283;
+  padding: 2px;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
+}
+.admin-form__fieldset {
+  margin-bottom: 15px;
 }
 
-.admin_form{
-    display: flex;
-    flex-direction: column;
+.admin-card__delete-area {
+  position: relative;
+}
+.admin-card__delete-tooltip {
+  visibility: hidden;
+  position: absolute;
+  border-radius: 4px;
+  opacity: 0;
+  padding: 10px;
+  border: 1px black solid;
+  top: -70px;
+  left: 20px;
+  background-color: #fff;
+}
+.admin-card__delete-icon:hover + .admin-card__delete-tooltip {
+  visibility: visible;
+  opacity: 1;
+  transition-duration: 0.5s;
 }
 
-.admin_input {
-    border-radius: 4px;
-    margin-bottom: 10px;
-    padding: 5px;
+.admin-form__gender-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
 }
 
-.radio-gender{
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: 10px;
+.admin-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 20px 0px;
 }
 
-.radio-input{
-    -webkit-appearance: none;
-    border-radius: 50%;
-    border: 1px black solid;
-    height: 15px;
-    width: 15px;
-    cursor: pointer;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
+.admin-form-panel {
+  max-width: 30%;
+  border: 1px solid black;
+  padding: 30px;
+  box-shadow: 40px 5px 10px grey;
 }
 
-.radio-input:checked{
-    background-color: #484283;
-    padding: 2px;
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
+.admin-form__title {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.admin-form__submit {
+  border-radius: 4px;
+  background-color: #484283;
+  color: white;
+  padding: 10px;
+}
+.admin-form__submit:hover {
+  background-color: #262154;
+  transition-duration: 0.4s;
+}
+.admin-form__submit:active {
+  background-color: #0d0930;
+}
+.admin-form__error {
+  color: red;
+  font-size: 10px;
 }
 
-.fieldset_radio{
-    margin-bottom: 15px;
+.admin-card-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
 }
 
-.delete_zone{
-    position: relative;
+.admin-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  box-shadow: 5px 5px 10px grey;
+  max-width: 30%;
+  width: 360px;
 }
 
-.delete_tooltip{
-    visibility: hidden;
-    position: absolute;
-    border-radius: 4px;
-    opacity: 0;
-    padding: 10px;
-    border: 1px black solid;
-    top: -70px;
-    left: 20px;
-    background-color: #fff;
+.admin-bar__logo {
+  font-weight: 1000;
+  font-size: 50px;
+  color: white;
+  text-decoration: none;
 }
 
-.delete_img:hover + .delete_tooltip{
-    visibility: visible;
-    opacity: 1;
-    transition-duration: 0.5s;
+.admin-footer {
+  padding: 30px 0;
+  text-align: center;
 }
 
-.gender-h{
-    text-align: center;
-    font-size: 18px;
-    font-weight: 700;
+.admin-card__edit-icon {
+  width: 25px;
+  height: 25px;
+}
+.admin-card__actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
 }
 
-.admin_menu{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 20px 0px;
+.admin-list-title {
+  text-align: center;
+  font-size: 35px;
 }
 
-.admin_form_space{
-    max-width: 30%;
-    border: 1px solid black;
-    padding: 30px;
-    box-shadow: 40px 5px 10px grey;;
+@media screen and (max-width: 1200px) {
+  .container {
+    max-width: 700px;
+  }
+  .admin-form-panel {
+    max-width: 60%;
+  }
+  .admin-card {
+    max-width: 49%;
+  }
 }
-
-.form_h {
-    font-size: 20px;
-    margin-bottom: 20px;
+@media screen and (max-width: 750px) {
+  .container {
+    max-width: 350px;
+  }
+  .admin-form-panel {
+    max-width: 100%;
+  }
+  .admin-card {
+    max-width: 100%;
+  }
 }
-
-.form_sumbit{
-    border-radius: 4px;
-    background-color: #484283;
-    color: white;
-    padding: 10px;
-}
-
-.form_sumbit:hover{
-    background-color: #262154;
-    transition-duration: 0.4s;
-}
-    
-.form_sumbit:active{
-    background-color: #0d0930;
-}
-
-.error{
-    color: red;
-    font-size: 10px;
-}
-
-.cards{
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 30px;
-}
-
-.card{
-    display: flex;
-    flex-direction: column;
-    border: 1px solid black;
-    padding: 30px;
-    margin-bottom: 20px;
-    border-radius: 4px;
-    box-shadow: 5px 5px 10px grey;
-    max-width: 30%;
-    width: 360px;
-}
-
-.logo_text{
-    font-weight: 1000;
-    font-size: 50px;
-    color: white;
-    text-decoration: none;
-}
-
-.footer{
-    padding: 30px 0;
-    text-align: center;
-}
-
-.edit {
-    width: 25px;
-    height: 25px;
-}
-
-.delete-edit{
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 20px;
-}
-
-.all-cards-h{
-    text-align: center;
-    font-size: 35px;
-}
-
-@media screen and (max-width:1200px) {
-    .container{
-        max-width: 700px;
-    }
-
-    .admin_form_space{
-        max-width: 60%;
-    }
-
-    .card{
-        max-width: 49%;
-    }
-}
-
-@media screen and (max-width:750px) {
-    .container {
-        max-width: 350px;
-    }
-
-    .admin_form_space{
-        max-width: 100%;
-    }
-
-    .card{
-        max-width: 100%;
-    }
-}
-
-@media screen and (max-width:370px) {
-    .container{
-        max-width: 250px;
-    }
-
-    .logo_text{
-        font-size: 40px;
-    }
-}
+@media screen and (max-width: 370px) {
+  .container {
+    max-width: 250px;
+  }
+  .admin-bar__logo {
+    font-size: 40px;
+  }
+}/*# sourceMappingURL=admin_style.css.map */

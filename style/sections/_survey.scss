@@ -1,0 +1,185 @@
+// Survey — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+#survey {
+    padding: 40px 0px;
+    padding-bottom: 85px;
+}
+
+.survey {
+    &__content {
+        background-color: $color-cream;
+        padding: 20px 100px;
+    }
+    &__step {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding-bottom: 30px;
+        row-gap: 20px;
+    }
+    &__title {
+        color: $color-ink;
+        font-weight: 700;
+        font-size: 30px;
+        margin-bottom: 8px;
+    }
+    &__subtitle {
+        font-weight: 400;
+        color: #808080;
+        font-size: 16px;
+    }
+    &__progress {
+        // margin: 20px 0px;
+        margin-bottom: 18px;
+    }
+    &__progress-number {
+        font-weight: 400;
+        color: $color-ink;
+        font-size: 24px;
+    }
+}
+
+.catalog-filter {
+    &__label {
+        cursor: pointer;
+    }
+    &__label-alt {
+        display: inline-block;
+    }
+}
+
+.survey {
+    &__footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+    }
+    &__next {
+        background-color: $color-cream;
+        border: 1px solid #444B58;
+        color: $color-ink;
+        border-radius: 4px;
+        padding: 12px 44px;
+        cursor: pointer;
+        &:hover {
+            background-color: $color-ink;
+            color: $color-white;
+            transition-duration: 0.8s;
+        }
+    }
+    &__divider {
+        border: none;
+        background-color: #808080;
+        height: 2px;
+        color: #808080;
+    }
+    &__pagination {
+        display: flex;
+        align-items: center;
+    }
+    &__message {
+        width: 100%;
+    }
+    &__hint {
+        color: $color-ink;
+        font-size: 24px;
+        font-weight: 400;
+        padding-bottom: 15px;
+    }
+    &__message-input {
+        max-width: 45%;
+        padding-bottom: 200px;
+        border-radius: 4px;
+        border: none;
+    }
+    &__next--invalid {
+        opacity: 0.5;
+        pointer-events: none;
+        cursor: none;
+    }
+    &__message-input::placeholder {
+        color: $color-sand;
+    }
+    &__message-input:hover::placeholder {
+        content: "+7 (___) ___-____";
+    }
+    &__result-title {
+        color: $color-ink;
+        font-weight: 700;
+        font-size: 30px;
+    }
+    &__result {
+        display: flex;
+        flex-direction: column;
+    }
+    &__result-caption {
+        color: $color-sand;
+        font-weight: 400;
+        font-size: 18px;
+    }
+    &__result-divider {
+        border: none;
+        background-color: $color-sand;
+        height: 2px;
+        color: $color-sand;
+        margin: 0px;
+    }
+    &__result-input {
+        padding: 15px;
+        margin-bottom: 15px;
+        max-width: 60%;
+    }
+    &__result-submit {
+        max-width: 30%;
+        margin-top: 15px;
+        background-color: $color-accent;
+        color: $color-white;
+        padding: 20px;
+        font-weight: 400;
+        font-size: 16px;
+        border: none;
+        border-radius: 4px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.5s;
+        }
+    }
+    &__previous {
+        border-radius: 50%;
+        background-color: $color-cream;
+        border: 1px solid black;
+        padding: 5px;
+        margin-right: 10px;
+        &:hover {
+            background-color: #f7e6dc;
+            transition-duration: 0.5s;
+        }
+    }
+    &__previous-icon {
+        width: 25px;
+        height: 25px;
+        padding: 3px;
+        cursor: pointer;
+    }
+    &__result-form {
+        margin-top: 20px;
+        background-color: $color-sand;
+        border-radius: 4px;
+        padding: 45px 40px;
+        position: relative;
+    }
+    &__completion-title {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 140%;
+        color: $color-white;
+    }
+    &__completion-text {
+        color: $color-white;
+        line-height: 140%;
+        font-size: 18px;
+        font-weight: 400;
+    }
+}
+

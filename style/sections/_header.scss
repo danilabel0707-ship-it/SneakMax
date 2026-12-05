@@ -1,0 +1,76 @@
+// Header — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+header {
+    background-color: $color-brand;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.site-header {
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+    &__top {
+        display: flex;
+        // justify-content: space-between;
+        align-items: center;
+        padding-top: 17px;
+    }
+}
+
+.site-footer {
+    &__nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.site-logo {
+    margin-right: 220px;
+}
+
+.site-nav {
+    // width: 62%;
+    &__list {
+        display: flex;
+        // justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+    }
+    &__link {
+        font-size: 14px;
+        font-weight: 400;
+        color: $color-white;
+        &:hover {
+            color: $color-accent;
+            transition-duration: 0.6S;
+        }
+    }
+}
+
+.brand-logo {
+    font-weight: 700;
+    font-size: 30px;
+    color: $color-white;
+}
+
+.site-header {
+    &__mobile-logo {
+        display: none;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 40px;
+        color: $color-white;
+    }
+    &__divider {
+        color: $color-white;
+        opacity: 50%;
+        margin-bottom: 0;
+    }
+}
+

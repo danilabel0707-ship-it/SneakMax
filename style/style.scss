@@ -1,0 +1,17 @@
+// Compile with Dart Sass: sass style.scss style.css --style=expanded
+@use "sections/reset";
+@use "sections/header";
+@use "sections/hero";
+@use "sections/catalog";
+@use "sections/about";
+@use "sections/survey";
+@use "sections/team";
+@use "sections/faq";
+@use "sections/contacts";
+@use "sections/feedback";
+@use "sections/footer";
+@use "sections/product-modal";
+@use "sections/cart-dialog";
+@use "sections/checkout-dialog";
+@use "sections/utilities";
+@use "sections/responsive";

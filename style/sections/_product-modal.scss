@@ -1,0 +1,202 @@
+// Product Modal — source-order-preserving SCSS.
+@use "../abstracts" as *;
+
+.product-modal {
+    &__overlay {
+        position: fixed;
+        justify-content: center;
+        align-items: center;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.29);
+        z-index: 2;
+    }
+    &__dialog {
+        max-height: 600px;
+        max-width: 1140px;
+        width: 100%;
+        background: $color-white;
+        position: relative;
+        padding: 50px;
+        overflow: auto;
+    }
+    &__main-image {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    &__article {
+        color: $color-muted;
+        font-weight: 400;
+        margin-right: 30px;
+    }
+    &__info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+.dialog {
+    &__close {
+        cursor: pointer;
+    }
+}
+
+.product-modal {
+    &__layout {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+.product-modal__stars,
+.product-modal__mobile-stars {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.product-modal {
+    &__meta {
+        color: $color-ink;
+    }
+    &__attributes-container {
+        margin: 30px 0px;
+    }
+    &__attributes {
+        display: flex;
+        justify-content: space-between;
+    }
+    &__attribute {
+        padding: 5px 25px;
+        border-radius: 4px;
+        border: 1px solid #B2B5BB;
+        transition-duration: 0.4s;
+        user-select: none;
+        &:hover {
+            border: 1px solid #ab2525;
+        }
+    }
+    &__section {
+        width: 55%;
+    }
+    &__prices {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    &__current-price {
+        color: $color-ink;
+        font-size: 30px;
+        font-weight: 700;
+        margin-right: 30px;
+    }
+    &__old-price {
+        color: $color-muted;
+    }
+    &__order-button {
+        width: 100%;
+        padding: 15px 0px;
+        background-color: $color-accent;
+        color: $color-white;
+        border: 0px;
+        border-radius: 4px;
+        margin-bottom: 15px;
+        &:hover {
+            background-color: $color-accent-hover;
+            transition-duration: 0.7s;
+        }
+        &:active {
+            background-color: #8C2828;
+            transition-duration: 0.4s;
+        }
+    }
+}
+
+.feedback {
+    &__illustration {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+        align-items: center;
+    }
+}
+
+.product-modal {
+    &__thumbnails {
+        display: flex;
+        justify-content: space-between;
+        & > img {
+            width: 60px;
+        }
+    }
+    &__features {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+    }
+    &__feature {
+        color: $color-muted;
+        font-size: 14px;
+        &::before {
+            content: url("../img/adv.svg");
+            margin-right: 20px;
+        }
+    }
+    &__description {
+        display: flex;
+        margin-top: 20px;
+    }
+}
+
+.product-modal__characteristics-title,
+.product-modal__description-title {
+    margin-bottom: 20px;
+    color: $color-ink;
+    font-size: 24px;
+}
+
+.product-modal {
+    &__description-wrap {
+        width: 45%;
+    }
+    &__characteristics {
+        display: flex;
+        flex-direction: column;
+        margin-left: 20px;
+    }
+}
+
+.page {
+    &--scroll-locked {
+        overflow: hidden;
+    }
+}
+
+.product-modal {
+    &__description-text {
+        line-height: 140%;
+        color: $color-ink;
+    }
+    &__characteristic-value {
+        line-height: 140%;
+        color: $color-ink;
+    }
+}
+
+.product-modal__close-area,
+.product-modal__mobile-close-area {
+    display: flex;
+    justify-content: space-between;
+}
+
+.survey {
+    &__phone-illustration {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+}
+
